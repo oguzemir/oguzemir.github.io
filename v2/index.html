@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oğuz Emir - Technical Artist</title>
+  <meta name="description" content="Oğuz Emir - Technical Artist. 2D/3D rigging, animation systems and game production pipelines. Blender, Maya, Spine2D, Unity, Unreal Engine.">
+  <meta property="og:title" content="Oğuz Emir - Technical Artist">
+  <meta property="og:description" content="2D/3D rigging, animation systems and game production pipelines.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#07080b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307080b'/%3E%3Crect x='12' y='14' width='18' height='12' rx='3' fill='none' stroke='%23ff6a2b' stroke-width='3'/%3E%3Crect x='34' y='38' width='18' height='12' rx='3' fill='none' stroke='%2335e0d0' stroke-width='3'/%3E%3Cpath d='M30 20 C42 20 30 44 34 44' fill='none' stroke='%23ff6a2b' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+
+  <!-- ============ BACKDROP ============ -->
+  <div class="bg" aria-hidden="true"><span class="bg-grid"></span><span class="bg-wash"></span></div>
+
+  <!-- ============ SCRUBBER RAIL (section timeline) ============ -->
+  <aside class="scrub" id="scrub" aria-hidden="true">
+    <span class="scrub-line"></span>
+    <span class="scrub-playhead" id="scrubPlayhead"></span>
+    <div class="scrub-keys" id="scrubKeys"></div>
+  </aside>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="brand" aria-label="Oğuz Emir - home">
+      <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true">
+        <rect x="10" y="13" width="19" height="13" rx="3" fill="none" stroke="var(--accent)" stroke-width="3.5"/>
+        <rect x="35" y="38" width="19" height="13" rx="3" fill="none" stroke="var(--accent-2)" stroke-width="3.5"/>
+        <path d="M29 19.5 C44 19.5 30 44.5 35 44.5" fill="none" stroke="var(--accent)" stroke-width="3.5"/>
+      </svg>
+      <span class="brand-text">OĞUZ EMİR<i class="mono">TECHNICAL ARTIST</i></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#rigs" data-i18n="nav.rigs">Free Rigs</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn" data-lang="en" type="button">EN</button>
+        <button class="lang-btn" data-lang="tr" type="button">TR</button>
+      </div>
+      <a href="assets/cv/oguz-emir-cv.pdf" class="btn btn-sm cv-open" data-i18n="nav.cv">CV</a>
+      <button class="burger" id="navBurger" type="button" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-grid">
+
+        <div class="hero-copy">
+          <p class="status mono">
+            <span class="status-dot"></span>
+            <span data-i18n="hero.status">AVAILABLE FOR TECHNICAL ART WORK</span>
+          </p>
+
+          <h1 class="hero-title">
+            <span class="ht-line" data-text="OĞUZ">OĞUZ</span>
+            <span class="ht-line outline" data-text="EMİR">EMİR</span>
+          </h1>
+
+          <p class="hero-role mono" data-i18n="hero.role">TECHNICAL ARTIST</p>
+
+          <p class="hero-type mono">
+            <span class="prompt">~$</span>
+            <span id="typewriter"></span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-desc" data-i18n="hero.desc">
+            I build rigging setups, game animations and technical tools that connect DCC to engine -
+            Blender, Maya, Spine2D, Unity and Unreal Engine.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.cta1">See the work</a>
+            <a href="assets/cv/oguz-emir-cv.pdf" class="btn btn-ghost cv-open" data-i18n="hero.cta2">Open CV</a>
+          </div>
+
+          <div class="hero-socials" id="heroSocials"></div>
+        </div>
+
+        <!-- ---- node graph panel ---- -->
+        <div class="graph-panel">
+          <div class="gp-bar">
+            <span class="gp-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="mono gp-name">character_pipeline.graph</span>
+            <span class="mono gp-live" data-i18n="hero.graphLabel">PIPELINE GRAPH · LIVE</span>
+          </div>
+          <div class="gp-canvas-wrap">
+            <canvas id="graphCanvas" aria-hidden="true"></canvas>
+            <span class="gp-corner c-tl"></span><span class="gp-corner c-tr"></span>
+            <span class="gp-corner c-bl"></span><span class="gp-corner c-br"></span>
+            <p class="gp-alt">A live diagram of my pipeline: DCC tools feeding rigging and tooling nodes, which feed Unity and Unreal Engine.</p>
+          </div>
+          <div class="gp-foot mono">
+            <span id="gpEval">EVAL <b>-</b></span>
+            <span id="gpNodes">NODES <b>0</b></span>
+            <span id="gpFps">FPS <b>--</b></span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="hero-scroll mono" aria-hidden="true">
+        <span data-i18n="hero.scroll">SCROLL</span>
+        <span class="hs-line"></span>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack">
+        <span>RIGGING</span><i>◆</i><span>ANIMATION SYSTEMS</span><i>◆</i><span>PIPELINE TOOLS</span><i>◆</i>
+        <span>MAYA</span><i>◆</i><span>BLENDER</span><i>◆</i><span>SPINE2D</span><i>◆</i>
+        <span>UNITY</span><i>◆</i><span>UNREAL ENGINE 5</span><i>◆</i><span>PYTHON</span><i>◆</i>
+        <span>MEL</span><i>◆</i><span>C#</span><i>◆</i><span>C++</span><i>◆</i><span>NIAGARA</span><i>◆</i>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <header class="sec-head reveal">
+        <span class="sec-kicker mono" data-i18n="about.kicker">// WHO</span>
+        <h2 class="sec-title" data-i18n="about.title">About</h2>
+        <span class="sec-num mono">01</span>
+        <span class="keybar" aria-hidden="true"></span>
+      </header>
+
+      <div class="about-grid">
+        <div class="about-media reveal">
+          <div class="photo">
+            <img src="assets/img/profile.jpg" alt="Oğuz Emir" onerror="this.remove()">
+            <span class="photo-scan" aria-hidden="true"></span>
+            <span class="photo-tag mono">OĞUZ_EMİR // TA</span>
+          </div>
+          <div class="now-card">
+            <span class="mono now-label"><span class="status-dot"></span><span data-i18n="about.nowTitle">Currently</span></span>
+            <p data-i18n="about.nowText">Technical Artist at Paxie Games, Istanbul - rigging, animation and tooling on mobile titles.</p>
+          </div>
+        </div>
+
+        <div class="about-body reveal">
+          <p class="about-lead" data-i18n-html="about.lead">
+            Hi, I'm <em>Oğuz</em> - a 24 y/o Technical Artist focused on 2D/3D rigging, animation systems and game production pipelines.
+          </p>
+          <p data-i18n="about.p1">
+            I build rigging setups, game animations and technical tools with Blender, Maya, Spine2D, Unity and Unreal Engine.
+          </p>
+          <p data-i18n="about.p2">
+            On the technical side I write Python &amp; MEL for Maya, C# for Unity and C++ for Unreal.
+          </p>
+
+          <div class="stats">
+            <div class="stat"><b class="stat-num" data-count="8">0</b><span class="mono" data-i18n="about.stat1">YEARS IN PRODUCTION</span></div>
+            <div class="stat"><b class="stat-num" data-count="10">0</b><span class="mono" data-i18n="about.stat2">SHIPPED PROJECTS</span></div>
+            <div class="stat"><b class="stat-num" data-count="6">0</b><span class="mono" data-i18n="about.stat3">STUDIOS</span></div>
+            <div class="stat"><b class="stat-num">∞</b><span class="mono" data-i18n="about.stat4">TOOLS SHIPPED</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <header class="sec-head reveal">
+        <span class="sec-kicker mono" data-i18n="skills.kicker">// WHAT</span>
+        <h2 class="sec-title" data-i18n="skills.title">Core Skills</h2>
+        <span class="sec-num mono">02</span>
+        <span class="keybar" aria-hidden="true"></span>
+      </header>
+      <p class="sec-sub reveal" data-i18n="skills.sub">Ten things I do, and the stack I do them with.</p>
+
+      <div class="filters reveal" id="skillFilters" role="group" aria-label="Filter skills"></div>
+      <div class="skill-grid" id="skillGrid"></div>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section class="section" id="stack">
+      <header class="sec-head reveal">
+        <span class="sec-kicker mono" data-i18n="stack.kicker">// TOOLS</span>
+        <h2 class="sec-title" data-i18n="stack.title">Stack</h2>
+        <span class="sec-num mono">03</span>
+        <span class="keybar" aria-hidden="true"></span>
+      </header>
+      <p class="sec-sub reveal" data-i18n="stack.sub">Daily drivers, grouped by where they sit in the pipeline.</p>
+      <div class="stack-grid" id="stackGrid"></div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <header class="sec-head reveal">
+        <span class="sec-kicker mono" data-i18n="exp.kicker">// WHERE</span>
+        <h2 class="sec-title" data-i18n="exp.title">Experience</h2>
+        <span class="sec-num mono">04</span>
+        <span class="keybar" aria-hidden="true"></span>
+      </header>
+
+      <label class="toggle reveal">
+        <input type="checkbox" id="freelanceToggle">
+        <span class="tg-track" aria-hidden="true"><span class="tg-thumb"></span></span>
+        <span class="mono" data-i18n="exp.freelance">SHOW FREELANCE</span>
+      </label>
+
+      <div class="timeline" id="timeline"></div>
+      <div class="center reveal">
+        <button class="btn btn-ghost" id="timelineMore" type="button" data-i18n="exp.more">Show earlier roles ↓</button>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <header class="sec-head reveal">
+        <span class="sec-kicker mono" data-i18n="proj.kicker">// WORK</span>
+        <h2 class="sec-title" data-i18n="proj.title">Shipped &amp; In Production</h2>
+        <span class="sec-num mono">05</span>
+        <span class="keybar" aria-hidden="true"></span>
+      </header>
+      <p class="sec-sub reveal" data-i18n="proj.sub">Games I rigged, animated or built pipelines for.</p>
+      <div class="proj-grid" id="projGrid"></div>
+    </section>
+
+    <!-- ============ FREE RIGS ============ -->
+    <section class="section" id="rigs">
+      <div class="rigs-box reveal">
+        <span class="rigs-glow" aria-hidden="true"></span>
+        <span class="mono sec-kicker" data-i18n="rigs.tag">// FREE RIGS</span>
+        <h2 data-i18n="rigs.title">I share my rigs. For free.</h2>
+        <p data-i18n="rigs.desc">
+          Production-quality character rigs, ready to animate - download them on Gumroad,
+          use them in your reels, break them, learn from them.
+        </p>
+        <a class="btn btn-primary btn-lg" href="https://physicss.gumroad.com/" target="_blank" rel="noopener">
+          <span data-i18n="rigs.cta">Get free rigs on Gumroad</span> <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <header class="sec-head reveal">
+        <span class="sec-kicker mono" data-i18n="contact.kicker">// TALK</span>
+        <h2 class="sec-title" data-i18n="contact.title">Contact</h2>
+        <span class="sec-num mono">06</span>
+        <span class="keybar" aria-hidden="true"></span>
+      </header>
+
+      <div class="contact-grid reveal">
+        <div>
+          <h3 class="contact-big" data-i18n-html="contact.big">Got a rig that <em>fights back</em>?</h3>
+          <p class="contact-desc" data-i18n="contact.desc">
+            Rigging, animation systems, pipeline tooling or a workflow that hurts - tell me about it.
+          </p>
+          <div class="contact-rows">
+            <div class="crow">
+              <span class="mono crow-label" data-i18n="contact.mailLabel">EMAIL</span>
+              <a class="mono crow-value link" href="mailto:oguzyeager@gmail.com">oguzyeager@gmail.com</a>
+            </div>
+            <div class="crow">
+              <span class="mono crow-label" data-i18n="contact.locLabel">BASED IN</span>
+              <span class="mono crow-value" data-i18n="contact.loc">Istanbul, Türkiye · Remote-friendly</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-socials" id="contactSocials"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span class="mono">© <span id="year">2026</span> Oğuz Emir</span>
+    <span class="mono footer-note" data-i18n="footer.note">hand-rigged, hand-keyed, hand-coded</span>
+  </footer>
+
+  <!-- ============ CV MODAL ============ -->
+  <div class="cv-modal" id="cvModal" hidden>
+    <div class="cv-backdrop" data-cv-close></div>
+    <div class="cv-dialog" role="dialog" aria-modal="true" aria-label="CV">
+      <div class="cv-bar">
+        <span class="mono">oguz-emir-cv.pdf</span>
+        <span class="cv-actions">
+          <a class="mono link" href="assets/cv/oguz-emir-cv.pdf" target="_blank" rel="noopener" data-i18n="cv.newtab">Open in new tab ↗</a>
+          <button class="cv-close" type="button" aria-label="Close" data-cv-close>✕</button>
+        </span>
+      </div>
+      <iframe id="cvFrame" title="CV"></iframe>
+    </div>
+  </div>
+
+  <script src="js/data.js?v=1"></script>
+  <script src="js/main.js?v=1"></script>
+</body>
+</html>

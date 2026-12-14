@@ -1,36 +1,38 @@
-# v4: the page is a shot
+# Oguz Emir · Teknik sanatçı portfolyosu
 
-The whole portfolio behaves like a scene in an animation package. Scrolling moves the
-playhead, each section is a key, and the hero is a live IK rig.
+[oguzemir.github.io](https://oguzemir.github.io/) adresindeki site bu deponun `main` dalının kökünden yayımlanır. Yeni içerikleri kök dizindeki dosyalarda düzenleyin.
 
-Local: <http://localhost:4173/> (the previous site lives in `v4/`)
+`index.html` dosyasını doğrudan açabilirsiniz. Bu klasör kendi başına çalışır. Harici ürün ve profil bağlantıları dışında ağ bağlantısı gerekmez. Yazı tipleri ve görseller yereldir.
 
-```
-./
-  index.html          all content (edit text here)
-  css/style.css       design tokens at the top (:root)
-  js/main.js          every interaction, split into numbered sections
-  img/                originals
-  img/web/            optimized WebP copies the site actually loads
-  cv/                 Oguz_EMIR_Resume.pdf
-```
+## Önceki sürümler
 
-## What's in it
+Her klasör kendi kaynaklarını içerir. Eski sürümler ana sayfadan bağımsız açılır.
 
-| Section | Idea |
+| Sürüm | Kaynak |
 | --- | --- |
-| Loader | counts frames 0000 → 0024, then wipes up (once per session) |
-| Hero (SH000) | a FABRIK IK chain with bend limits that chases the cursor (or your finger). Skin / Joints / Wire display layers. The name letters sit on springs, drop in with overshoot and react to the mouse |
-| Timeline HUD | fixed at the bottom. Scroll = playhead, sections = keyframes. Drag the ruler to scrub, click a key to jump, **Space** plays the page, **, / .** jump to the previous / next key, 0.5× / 1× / 2× speed |
-| Character sheet (SH010) | portrait and a Maya-style Outliner |
-| Shots (SH020) | the seven games, each with its store link |
-| Dopesheet (SH030) | career as tracks on a time ruler with a "now" line. Click a track to expand it |
-| Channel box (SH040) | skills, each with a small animation curve and a ball riding it |
-| Playground (SH050) | a working graph editor: drag the tangents, and the ball shows spacing with onion skin, squash & stretch and arcs |
-| Awards, Contact | education (featured), the two award projects, email copy button, socials, CV |
+| [v1](https://oguzemir.github.io/v1/) | 2025 portfolyosunun son sürümü, `9ee7e95` |
+| [v2](https://oguzemir.github.io/v2/) | Düğüm tabanlı portfolyo |
+| [v3](https://oguzemir.github.io/v3/) | Masaüstü arayüzü |
+| [v4](https://oguzemir.github.io/v4/) | Depodaki mevcut v4 arşivi |
+| [v5](https://oguzemir.github.io/v5/) | Yeni tasarımdan hemen önce yayında olan sürüm, `9558dda` |
 
-## Notes
+Ana sayfa CV için `assets/Oguz_EMIR_Resume.pdf` dosyasını kullanır. Eski bağlantıların çalışması için `cv/Oguz_EMIR_Resume.pdf` dosyası da korunur. CV değiştiğinde bu iki dosyayı birlikte güncelleyin.
 
-- There's no build step and no framework. Fonts come from Google Fonts.
-- `prefers-reduced-motion` is respected: no loader, no springs, and the rig renders one still pose.
-- After editing CSS/JS, bump `?v=` on the two links in `index.html` so browsers don't serve an old cached copy.
+## Kontroller
+
+- Girişteki mekanik tentacle imleci takip eder. İmleci 2,6 saniye sabit tutarsanız kol kendi hareketine döner. Dokunarak veya çizim alanına odaklanıp ok tuşlarıyla da poz verebilirsiniz. Shift tuşuyla adımı büyütebilirsiniz.
+- Duraklatma düğmesi hareketi dondurur. Bu durumda sürüklediğinizde kol bıraktığınız yerde kalır. Escape veya sıfırlama düğmesi başlangıç pozunu ve katmanları geri getirir. Hareket azaltma tercihi etkinse sayfa duraklatılmış açılır.
+- Skin metal segmentleri, Joints eklemleri, Wire tel kafesi gösterir. Onion skin önceki dört pozun izini çizer. Başlangıçta kapalıdır.
+- Zaman çizelgesini sürükleyebilir, elmaslarla bölümler arasında gezebilir veya sayfayı 0,5×, 1× ve 2× hızda oynatabilirsiniz. Sayfa odaktayken boşluk tuşu oynatır veya duraklatır. Virgül ile önceki, nokta ile sonraki bölüme gidersiniz.
+- Atölyede eğri editörü ve üç animasyon oyunu bulunur.
+
+## İçerik ve dosyalar
+
+- `index.html` sayfa metinlerini, gezinmeyi, yakında çıkacak iki ürünü ve iletişimi içerir. Türkçe metinler için `data-tr`, erişilebilir etiketler için `data-label` kullanılır.
+- `portfolio.js` projeleri ve iş deneyimini tutar. Metin çiftlerinde önce İngilizce, sonra Türkçe gelir.
+- `gumroad.js` yayımlanmış sekiz ürünün adını, yazılımını, kapak yolunu ve bağlantısını saklar. Bu ürünler iki önizlemenin hemen ardından aynı listede gösterilir. Maya ve Blender filtreleri tüm listeye uygulanır. Liste otomatik güncellenmez.
+- `main.js` gezinmeyi, dil seçimini, proje pencerelerini ve filtreleri yönetir. `style.css` sayfa renklerini ve yerleşimini tanımlar.
+- `armature.js` tek bir mekanik kolun 14 parçasını ve rig çizgilerini aynı Canvas üzerinde oluşturur. `timeline.js` ve `timeline.css` zaman çizelgesini, `arcade.js` ve `arcade.css` atölyeyi çalıştırır.
+- `assets/` altında görseller, CV, ikonlar, Anton ve DM Sans yazı tipleri ile lisansları yer alır.
+
+“Spider-Man & Peter Parker & Venom in one Rig | Maya” ve “Gwen & She-Venom in one Rig | Maya” ürünleri “Coming soon” etiketiyle gösterilir. Maya sahneleri, FBX dosyaları, fragmanlar ve yayımlanmamış ürünlerin indirme bağlantıları pakete dahil değildir.

@@ -2,518 +2,229 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Oğuz Emir · Technical Artist</title>
-  <meta name="description" content="Oğuz Emir is a Technical Artist in Istanbul. 2D and 2.5D Spine animation and rigging, Unity integration and C# tools, plus 3D rigging in Maya and Unreal, for games like Rogue Legend, Apex Legends and Rise Online World.">
-  <meta name="theme-color" content="#0d0d0f">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oguz Emir — Technical Artist</title>
+  <meta name="description" content="Oguz Emir, technical artist and game animator based in Istanbul. Character rigging, 2D and 3D animation, and tools for artists in Spine, Unity, Maya and Unreal Engine.">
+  <meta name="theme-color" content="#101014">
+  <meta property="og:title" content="Oguz Emir — Technical Artist">
+  <meta property="og:image" content="assets/profile.webp">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Oğuz Emir · Technical Artist">
-  <meta property="og:description" content="Spine, Unity and 3D rigging for games. Istanbul.">
-  <meta property="og:image" content="img/web/profile.webp">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d0d0f'/%3E%3Cpath d='M16 5l11 11-11 11L5 16z' fill='%23ff6a2b'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=4.4">
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Oguz Emir","jobTitle":"Technical Artist","email":"mailto:oguzemir.2210@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Istanbul","addressCountry":"TR"},"url":"https://oguzemir.github.io/","sameAs":["https://www.linkedin.com/in/oguzxemir/","https://www.artstation.com/oguzemir","https://www.instagram.com/physicsanim"]}
-  </script>
+  <link rel="icon" href="assets/key.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="arcade.css">
+  <link rel="stylesheet" href="timeline.css">
+  <script defer src="portfolio.js"></script>
+  <script defer src="gumroad.js"></script>
+  <script defer src="main.js"></script>
+  <script defer src="armature.js"></script>
+  <script defer src="arcade.js"></script>
+  <script defer src="timeline.js"></script>
 </head>
-<body>
-  <a class="skip" href="#work">Skip to work</a>
-
-  <!-- ░░ LOADER ░░ -->
-  <div class="loader" id="loader" aria-hidden="true">
-    <div class="loader__inner">
-      <span class="loader__label">baking keys</span>
-      <span class="loader__frame" id="loaderFrame">0000</span>
-      <span class="loader__bar"><i id="loaderBar"></i></span>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13M7 10l5 5 5-5M4 16v5h16v-5"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M14 6V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h1"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5 19 19M5 19 19 5"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.4" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.2-8 12-8 12S4 15.2 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  </svg>
+  <a class="skip" href="#work" data-tr="Projelerime geç">Skip to work</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="#top"><span>Oguz Emir</span><i aria-hidden="true"></i></a>
+      <nav id="navigation" aria-label="Main" data-label="Ana menü">
+        <a href="#work" data-tr="Projeler">Work</a>
+        <a href="#products" data-tr="Ücretsiz Ürünler">Free Products</a>
+        <a href="#about" data-tr="Hakkımda">About</a>
+        <a href="#experience" data-tr="Deneyim">Experience</a>
+        <a href="#playground" data-tr="Atölye">Lab</a>
+        <a class="compact-contact" href="#contact" data-tr="İletişim">Contact</a>
+      </nav>
+      <div class="mast-tools">
+        <div class="locale" role="group" aria-label="Language" data-label="Dil">
+          <button type="button" lang="en" aria-label="English" data-lang="en" aria-pressed="true">EN</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" lang="tr" aria-label="Türkçe" data-lang="tr" aria-pressed="false">TR</button>
+        </div>
+        <a class="pill contact-link" href="#contact"><span data-tr="İletişim">Let's talk</span><svg class="ico" aria-hidden="true"><use href="#up-right"/></svg></a>
+        <button class="mobile-toggle" type="button" aria-label="Menu" data-label="Menü" aria-expanded="false" aria-controls="navigation"><i></i><i></i></button>
+      </div>
     </div>
-  </div>
-
-  <!-- ░░ TOP BAR ░░ -->
-  <header class="top" id="top">
-    <a class="brand" href="#hero" aria-label="Oguz Emir, back to top">
-      <span class="brand__key" aria-hidden="true"></span>
-      <span class="brand__name">Oğuz Emir</span><span class="brand__ext">Portfolyo</span>
-    </a>
-    <nav class="nav" id="nav" aria-label="Sections">
-      <a href="#work">Work</a>
-      <a href="#dopesheet">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#playground">Playground</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="btn btn--ghost btn--sm top__cv" href="cv/Oguz_EMIR_Resume.pdf" target="_blank" rel="noopener">
-      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0l-3-3m3 3l3-3M3 13h10" /></svg>
-      CV
-    </a>
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
   </header>
 
   <main>
-    <!-- ░░ SH000 HERO ░░ -->
-    <section class="hero" id="hero" data-key="Hero" data-shot="SH000">
-      <canvas class="hero__rig" id="rig" aria-hidden="true"></canvas>
-
-      <div class="viewport-hud" aria-hidden="true">
-        <span class="hud-corner hud-corner--tl"></span><span class="hud-corner hud-corner--tr"></span>
-        <span class="hud-corner hud-corner--bl"></span><span class="hud-corner hud-corner--br"></span>
-        <div class="hud hud--tl">persp&nbsp;&nbsp;·&nbsp;&nbsp;<span id="hudFps">60</span> fps</div>
-        <div class="hud hud--readout">
-          <div><b>ctrl_hand_IK</b></div>
-          <div>tx <span id="hudTx">0.00</span></div>
-          <div>ty <span id="hudTy">0.00</span></div>
-          <div>solver FABRIK · 14 jnt</div>
+    <section id="intro" class="wrap hero" aria-labelledby="profession">
+      <div class="intro">
+        <h1 class="display" id="profession"><span data-tr="TEKNİK">TECHNICAL</span> <span><span data-tr="SANATÇI">ARTIST</span><i aria-hidden="true"></i></span></h1>
+        <p data-tr="Oyun karakterlerine rig kuruyor, onları Spine’da 2D, Maya ve Unreal Engine’de 3D olarak canlandırıyorum.">I rig and animate characters for games, from 2D in Spine to 3D in Maya and Unreal Engine.</p>
+        <div class="actions">
+          <a class="pill primary" href="#work"><span data-tr="Projelerim">View work</span><svg aria-hidden="true" class="ico down"><use href="#arrow"/></svg></a>
+          <a class="text-link" href="assets/Oguz_EMIR_Resume.pdf" download><svg aria-hidden="true" class="ico"><use href="#download"/></svg><span data-tr="CV indir">Download CV</span></a>
         </div>
       </div>
 
-      <div class="hero__content wrap">
-        <h1 class="hero__title" aria-label="Oguz Emir">
-          <span class="line" data-spring>Oguz</span>
-          <span class="line line--outline" data-spring>Emir</span>
-        </h1>
-        <p class="hero__role reveal">Technical Artist</p>
-        <p class="hero__lede reveal">I bring game characters to life in 2D and 2.5D: Spine rigs and animation, integrated into Unity with C# tools the team can tune. When a project needs 3D, I rig and animate in Maya and Unreal too.</p>
-        <div class="hero__cta reveal">
-          <a class="btn btn--key" href="#work">See the work <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10m0 0l-4-4m4 4l4-4"/></svg></a>
-          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+      <div class="showcase" role="group" aria-label="Interactive tentacle rig" data-label="Etkileşimli tentacle rigi">
+        <div class="stage">
+          <canvas id="armature" tabindex="0" role="group" aria-label="Move the pointer or use the arrow keys to pose the tentacle. Escape resets the pose." data-label="Tentacle’ı fareyle veya ok tuşlarıyla hareket ettir. Escape ile pozu sıfırla."></canvas>
+          <div class="rig-hud" aria-hidden="true">
+            <span>persp · <span id="hudFps">–</span> fps</span>
+            <span class="rig-axes">tx <span id="hudTx">0.00</span><br>ty <span id="hudTy">0.00</span></span>
+            <span class="rig-hint" data-tr="İmleci hareket ettir">Move your cursor</span>
+          </div>
         </div>
-      </div>
-
-      <div class="rig-tools reveal" role="group" aria-label="Rig display layers">
-        <span class="rig-tools__label">display</span>
-        <button class="chip is-on" data-layer="skin" aria-pressed="true">Skin</button>
-        <button class="chip is-on" data-layer="joints" aria-pressed="true">Joints</button>
-        <button class="chip" data-layer="wire" aria-pressed="false">Wire</button>
-        <span class="rig-tools__hint">move the cursor, the rig follows</span>
-      </div>
-
-      <dl class="stats wrap">
-        <div class="stat reveal"><dt>game credits</dt><dd><span data-count="7">0</span></dd><small>PC &amp; mobile</small></div>
-        <div class="stat reveal"><dt>working since</dt><dd><span data-count="2017" data-from="1990">1990</span></dd></div>
-      </dl>
-    </section>
-
-    <!-- ░░ SH010 ABOUT ░░ -->
-    <section class="section about" id="about" data-key="About" data-shot="SH010">
-      <div class="wrap">
-        <header class="sec-head reveal">
-          <span class="sec-head__shot">SH010</span>
-          <h2>The character sheet</h2>
-          <span class="sec-head__range" data-range></span>
-        </header>
-
-        <div class="about__grid">
-          <figure class="portrait reveal">
-            <div class="portrait__frame">
-              <img src="img/web/profile.webp" alt="Portrait of Oguz Emir" width="1000" height="1000" loading="lazy">
-              
-            </div>
-          </figure>
-
-          <div class="panel outliner reveal">
-            <div class="panel__bar"><span>Outliner</span><span class="panel__dots"><i></i><i></i><i></i></span></div>
-            <ul class="tree">
-              <li><span class="t-ico t-ico--grp"></span>root</li>
-              <li class="d1"><span class="t-ico t-ico--jnt"></span>oguz_emir<span class="t-note">selected</span></li>
-              <li class="d2"><span class="t-ico t-ico--ctl"></span>role<span class="t-val">Technical Artist</span></li>
-              <li class="d2"><span class="t-ico t-ico--ctl"></span>focus<span class="t-val">Spine · Unity · 2D/2.5D</span></li>
-              <li class="d2"><span class="t-ico t-ico--ctl"></span>based_in<span class="t-val">Istanbul, TR</span></li>
-              <li class="d2"><span class="t-ico t-ico--ctl"></span>currently<span class="t-val">Paxie Games</span></li>
-              <li class="d2"><span class="t-ico t-ico--ctl"></span>studied<span class="t-val">Animation, Topkapi Uni.</span></li>
-                          </ul>
-          </div>
-
-          <div class="about__text reveal">
-            <p class="big">I sit where art meets engineering. Most days that means Spine: 2D and 2.5D rigs with clean mesh topology, animation with real weight and timing, and exports developers can drop straight into Unity.</p>
-            <p>In Unity I set up the Spine integration, prefabs and particle systems, and I write configurable C# tools so product and animation teams can tune game feel themselves. I care about the quality and optimization of every animation asset, and I work closely with programmers until the gameplay feels right.</p>
-            <p>I'm just as comfortable in 3D. I've shipped Maya rigs, Unreal animation systems and Python/MEL pipeline tools for Apex Legends, Rise Online World and V.O.L.T. The principles come first either way: anticipation, squash and stretch, arcs and spacing.</p>
-          </div>
+        <div class="pose-tools" role="group" aria-label="Rig controls" data-label="Rig kontrolleri">
+          <button type="button" class="pose-reset" id="motion-toggle" aria-label="Pause animation" data-label="Hareketi duraklat" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6v12M16 6v12"/><path d="m7 5 12 7-12 7Z"/></svg></button>
+          <button type="button" data-layer="skin" aria-pressed="true">Skin</button>
+          <button type="button" data-layer="joints" aria-pressed="true">Joints</button>
+          <button type="button" data-layer="wire" aria-pressed="false">Wire</button>
+          <button type="button" id="onion-switch" aria-pressed="false" data-tr="Hareket izi">Onion skin</button>
+          <button type="button" class="pose-reset" id="restore" aria-label="Reset pose and layers" data-label="Pozu ve katmanları sıfırla">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>
+          </button>
         </div>
       </div>
     </section>
 
-    <!-- ░░ SH020 WORK ░░ -->
-    <section class="section work" id="work" data-key="Work" data-shot="SH020">
+    <div class="wrap toolkit" aria-label="Tools" data-label="Araçlar" role="group">
+      <span><img src="assets/tools/spine.svg" alt="">Spine</span>
+      <span><img src="assets/tools/unity.svg" alt="">Unity</span>
+      <span><img src="assets/tools/maya.svg" alt="">Maya</span>
+      <span><img src="assets/tools/unreal.svg" alt="">Unreal Engine</span>
+      <span><img src="assets/tools/blender.svg" alt="">Blender</span>
+      <span><img src="assets/tools/python.svg" alt="">Python</span>
+    </div>
+
+    <section id="work" class="wrap section" aria-labelledby="work-title">
+      <div class="section-top">
+        <h2 id="work-title" class="display"><span data-tr="Seçili projeler">Selected work</span><sup>07</sup></h2>
+        <div class="gallery-tools">
+          <button type="button" class="text-link" id="change-view" aria-controls="gallery" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#list"/></svg><span>Project index</span></button>
+          <div class="step-group">
+            <button type="button" class="circle" id="work-prev" aria-label="Previous projects" data-label="Önceki projeler"><svg class="ico back" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button type="button" class="circle" id="work-next" aria-label="Next projects" data-label="Sonraki projeler"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div id="gallery"></div>
+      <div class="runway" aria-hidden="true"><span></span></div>
+      <noscript>Apex Legends · Rogue Legend · V.O.L.T · Rise Online World · Reflection: The Greed · Slime Spy: Ninja Assassin · Old War</noscript>
+    </section>
+
+    <section id="products" class="ink section" aria-labelledby="product-title">
       <div class="wrap">
-        <header class="sec-head reveal">
-          <span class="sec-head__shot">SH020</span>
-          <h2>Shots I've worked on</h2>
-          <span class="sec-head__range" data-range></span>
-        </header>
-
-        <div class="shots">
-          <article class="shot shot--tall reveal" style="--accent:#ffb23f">
-            <a class="shot__link" href="https://play.google.com/store/apps/details?id=com.pockethaven.roguelegend" target="_blank" rel="noopener" aria-label="Rogue Legend on Google Play"></a>
-            <div class="shot__media"><img src="img/web/rogue-legend.webp" alt="Rogue Legend key art" loading="lazy" style="object-position:50% 0%"></div>
-            <div class="shot__body">
-              <div class="shot__meta"><span>SH021</span><span>Oct 2025 – Jun 2026</span></div>
-              <h3>Rogue Legend</h3>
-              <p class="shot__kind">Mobile RPG · <b>1M+ downloads</b> · Freelance</p>
-              <p>2D and 2.5D animation in Spine with Unity integration, plus configurable C# tools the team uses to tune game feel.</p>
-              <ul class="tags"><li>Spine</li><li>Unity</li><li>C#</li></ul>
-              <div class="shot__stores">
-                <a href="https://play.google.com/store/apps/details?id=com.pockethaven.roguelegend" target="_blank" rel="noopener">Google Play ↗</a>
-                <a href="https://apps.apple.com/tr/app/rogue-legend-roguelike-rpg/id6754965520" target="_blank" rel="noopener">App Store ↗</a>
-              </div>
+        <div class="section-top">
+          <h2 class="display" id="product-title"><span data-tr="Ücretsiz Ürünler">Free Products</span><sup>10</sup></h2>
+          <div class="filters" role="group" aria-label="Filter by software" data-label="Yazılıma göre filtrele">
+            <button type="button" data-tool="all" aria-pressed="true" data-tr="Tümü">All</button>
+            <button type="button" data-tool="Maya" aria-pressed="false">Maya</button>
+            <button type="button" data-tool="Blender" aria-pressed="false">Blender</button>
+          </div>
+        </div>
+        <div class="products">
+          <article data-app="Maya">
+            <div class="cover">
+              <img width="1600" height="900" loading="lazy" src="assets/spider-man-venom.webp" alt="">
+              <span class="status" data-tr="Yakında">Coming soon</span>
             </div>
+            <h3>Spider-Man &amp; Peter Parker &amp; Venom in one Rig | Maya</h3>
           </article>
-
-          <article class="shot shot--wide reveal" style="--accent:#e0348f">
-            <a class="shot__link" href="https://store.steampowered.com/app/1172470/Apex_Legends/" target="_blank" rel="noopener" aria-label="Apex Legends on Steam"></a>
-            <div class="shot__media"><img src="img/web/apex-legends.webp" alt="Apex Legends key art" loading="lazy" style="object-position:60% 30%"></div>
-            <div class="shot__body">
-              <div class="shot__meta"><span>SH022</span><span>Oct 2025 – Mar 2026</span></div>
-              <h3>Apex Legends</h3>
-              <p class="shot__kind">AAA battle royale · <b>100M+ players</b> · Freelance</p>
-              <p>Character rigging in Maya: IK/FK systems and control rigs that animators like to work with.</p>
-              <ul class="tags"><li>Maya</li><li>IK/FK</li><li>Control rigs</li></ul>
+          <article data-app="Maya">
+            <div class="cover">
+              <img width="1600" height="900" loading="lazy" src="assets/gwen-she-venom.webp" alt="">
+              <span class="status" data-tr="Yakında">Coming soon</span>
             </div>
-          </article>
-
-          <article class="shot reveal" style="--accent:#c9b28a">
-            <a class="shot__link" href="https://riseonlineworld.com/" target="_blank" rel="noopener" aria-label="Rise Online World website"></a>
-            <div class="shot__media"><img src="img/web/rise-online.webp" alt="Rise Online World logo" loading="lazy"></div>
-            <div class="shot__body">
-              <div class="shot__meta"><span>SH023</span><span>Sep 2023 – Feb 2026</span></div>
-              <h3>Rise Online World</h3>
-              <p class="shot__kind">Released PC MMORPG</p>
-              <p>Humanoid, quadruped and creature rigs, in-game and cinematic animation, automated retargeting.</p>
-              <ul class="tags"><li>Maya</li><li>UE</li><li>Retargeting</li></ul>
-            </div>
-          </article>
-
-          <article class="shot reveal" style="--accent:#e2263b">
-            <a class="shot__link" href="https://store.steampowered.com/app/3413390/VOLT/" target="_blank" rel="noopener" aria-label="V.O.L.T on Steam"></a>
-            <div class="shot__media"><img src="img/web/volt.webp" alt="V.O.L.T key art" loading="lazy"></div>
-            <div class="shot__body">
-              <div class="shot__meta"><span>SH024</span><span>Jun 2024 – Feb 2026</span></div>
-              <h3>V.O.L.T</h3>
-              <p class="shot__kind">Upcoming PC hero shooter</p>
-              <p>Character and weapon rigging, UE5 Animation Blueprints and Blend Spaces, and multi-rig automation tools in Python and MEL.</p>
-              <ul class="tags"><li>UE5</li><li>Python</li><li>MEL</li></ul>
-            </div>
-          </article>
-
-          <article class="shot reveal" style="--accent:#c98a3c">
-            <a class="shot__link" href="https://store.steampowered.com/app/4839400/Old_War_Demo/" target="_blank" rel="noopener" aria-label="Old War on Steam"></a>
-            <div class="shot__media"><img src="img/web/old-war.webp" alt="Old War: Legacy of Alp logo" loading="lazy"></div>
-            <div class="shot__body">
-              <div class="shot__meta"><span>SH025</span><span>Jun 2023 – Sep 2023</span></div>
-              <h3>Old War</h3>
-              <p class="shot__kind">Upcoming PC game</p>
-              <p>In-game and cinematic animation, humanoid and creature rigs, retargeting automation and trailer editing.</p>
-              <ul class="tags"><li>Animation</li><li>Rigging</li><li>Trailer</li></ul>
-            </div>
-          </article>
-
-          <article class="shot reveal" style="--accent:#b3162b">
-            <a class="shot__link" href="https://store.steampowered.com/app/2067260/Reflection_The_Greed/" target="_blank" rel="noopener" aria-label="Reflection: The Greed on Steam"></a>
-            <div class="shot__media"><img src="img/web/reflection.webp" alt="Reflection: The Greed key art" loading="lazy"></div>
-            <div class="shot__body">
-              <div class="shot__meta"><span>SH026</span><span>Dec 2021 – Apr 2023</span></div>
-              <h3>Reflection: The Greed</h3>
-              <p class="shot__kind">Released PC horror</p>
-              <p>In-game and cinematic animation, humanoid and creature rigs, retargeting automation and trailer editing.</p>
-              <ul class="tags"><li>Maya</li><li>Cinematics</li><li>Editing</li></ul>
-            </div>
-          </article>
-
-          <article class="shot reveal" style="--accent:#9be22d">
-            <a class="shot__link" href="https://www.youtube.com/watch?v=9QSz9F0Pop0" target="_blank" rel="noopener" aria-label="Slime Spy trailer on YouTube"></a>
-            <div class="shot__media"><img src="img/web/slime-spy.webp" alt="Slime Spy: Ninja Assassin comic-style art" loading="lazy"></div>
-            <div class="shot__body">
-              <div class="shot__meta"><span>SH027</span><span>Dec 2021 – May 2022</span></div>
-              <h3>Slime Spy: Ninja Assassin</h3>
-              <p class="shot__kind">Casual mobile · <b>100K+ downloads</b></p>
-              <p>Character and prop rigs, gameplay and intro animations, attachment rigs and sockets.</p>
-              <ul class="tags"><li>Rigging</li><li>Gameplay anim</li></ul>
-            </div>
+            <h3>Gwen &amp; She-Venom in one Rig | Maya</h3>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ░░ SH030 DOPESHEET ░░ -->
-    <section class="section dope" id="dopesheet" data-key="Experience" data-shot="SH030">
-      <div class="wrap">
-        <header class="sec-head reveal">
-          <span class="sec-head__shot">SH030</span>
-          <h2>Career dopesheet</h2>
-          <span class="sec-head__range" data-range></span>
-        </header>
-        <p class="sec-lede reveal">Each track is a job and each key is a start or end date. Click a track to expand it.</p>
-
-        <div class="sheet reveal" id="sheet" data-from="2017-06" data-to="2026-12">
-          <div class="sheet__ruler" id="sheetRuler" aria-hidden="true"></div>
-          <div class="sheet__now" id="sheetNow" aria-hidden="true"><span>now</span></div>
-
-          <div class="track" data-start="2026-06" data-end="now">
-            <button class="track__head" aria-expanded="false">
-              <span class="track__co">Paxie Games</span><span class="track__role">Game Animator</span>
-              <span class="track__date">Jun 2026 – Present</span>
-            </button>
-            <div class="track__lane"><span class="track__bar"></span></div>
-            <div class="track__body"><p>Fluid, responsive animation in Unity and Spine. I own the quality and optimization of animation assets, keep iterating so everything stays consistent with the game, and work closely with programmers on the feel of gameplay. When an animation problem needs a creative art fix, that's usually my job.</p><span class="track__loc">Istanbul, Turkey</span></div>
-          </div>
-
-          <div class="track track--free" data-start="2025-10" data-end="2026-06">
-            <button class="track__head" aria-expanded="false">
-              <span class="track__co">Rogue Legend</span><span class="track__role">Freelance · 2D Animator</span>
-              <span class="track__date">Oct 2025 – Jun 2026</span>
-            </button>
-            <div class="track__lane"><span class="track__bar"></span></div>
-            <div class="track__body"><p>2D and 2.5D animation in Spine for a mobile RPG with 1M+ downloads, plus the Unity integration and configurable C# tools the team uses to tune game feel.</p><span class="track__loc">Remote</span></div>
-          </div>
-
-          <div class="track track--free" data-start="2025-10" data-end="2026-03">
-            <button class="track__head" aria-expanded="false">
-              <span class="track__co">Apex Legends</span><span class="track__role">Freelance · Character Rigger</span>
-              <span class="track__date">Oct 2025 – Mar 2026</span>
-            </button>
-            <div class="track__lane"><span class="track__bar"></span></div>
-            <div class="track__body"><p>Character rigging in Maya for a 100M+ player battle royale: IK/FK systems and control rigs built for animators.</p><span class="track__loc">Remote</span></div>
-          </div>
-
-          <div class="track" data-start="2023-06" data-end="2026-02">
-            <button class="track__head" aria-expanded="false">
-              <span class="track__co">Rokogame Studios</span><span class="track__role">Technical Animator</span>
-              <span class="track__date">Jun 2023 – Feb 2026</span>
-            </button>
-            <div class="track__lane"><span class="track__bar"></span></div>
-            <div class="track__body"><p>Technical Animator on an upcoming FPS hero shooter (V.O.L.T) and on Rise Online World. 3D character animation, complex character, weapon and skill rigs, and scripting in Autodesk Maya (Python &amp; MEL) and Unreal Engine.</p><span class="track__loc">Istanbul, Turkey</span></div>
-          </div>
-
-          <div class="track" data-start="2022-02" data-end="2023-02">
-            <button class="track__head" aria-expanded="false">
-              <span class="track__co">Warner Bros. Discovery Turkey</span><span class="track__role">3D Generalist</span>
-              <span class="track__date">Feb 2022 – Feb 2023</span>
-            </button>
-            <div class="track__lane"><span class="track__bar"></span></div>
-            <div class="track__body"><p>Handled animation, environment design, modeling, lighting and visual effects in Blender for a documentary project that was later cancelled.</p><span class="track__loc">Istanbul, Turkey</span></div>
-          </div>
-
-          <div class="track" data-start="2021-10" data-end="2023-05">
-            <button class="track__head" aria-expanded="false">
-              <span class="track__co">Zonex Entertainment Studios</span><span class="track__role">Technical Animator</span>
-              <span class="track__date">Oct 2021 – May 2023</span>
-            </button>
-            <div class="track__lane"><span class="track__bar"></span></div>
-            <div class="track__body"><p>3D animation, rigging and modeling for Reflection: The Greed, plus video editing and social media.</p><span class="track__loc">Istanbul, Turkey</span></div>
-          </div>
-
-          <div class="track" data-start="2021-09" data-end="2022-03">
-            <button class="track__head" aria-expanded="false">
-              <span class="track__co">Demikro Technology</span><span class="track__role">Intern Animator</span>
-              <span class="track__date">Sep 2021 – Mar 2022</span>
-            </button>
-            <div class="track__lane"><span class="track__bar"></span></div>
-            <div class="track__body"><p>University internship in 2D and 3D animation production. I animated in both pipelines and learned how a professional studio runs day to day.</p><span class="track__loc">Istanbul, Turkey</span></div>
-          </div>
-
-          <div class="track" data-start="2017-07" data-end="2019-08">
-            <button class="track__head" aria-expanded="false">
-              <span class="track__co">Big Media &amp; Technology</span><span class="track__role">Intern Motion Designer</span>
-              <span class="track__date">Jul 2017 – Aug 2019</span>
-            </button>
-            <div class="track__lane"><span class="track__bar"></span></div>
-            <div class="track__body"><p>Video editing, motion graphics and graphic design for LEVEL and CHIP magazines.</p><span class="track__loc">Istanbul, Turkey</span></div>
-          </div>
+    <section id="about" class="wrap section bio" aria-labelledby="about-title">
+      <figure>
+        <img src="assets/profile.webp" alt="Oguz Emir" width="1000" height="1000" loading="lazy">
+      </figure>
+      <div class="bio-copy">
+        <h2 id="about-title" class="display" data-tr="Hakkımda">About me</h2>
+        <div class="about-tabs" role="tablist" aria-label="Profile" data-label="Profil">
+          <button type="button" id="profile-tab" role="tab" aria-controls="profile" aria-selected="true" data-tr="Profil">Profile</button>
+          <button type="button" id="skills-tab" role="tab" aria-controls="skills" aria-selected="false" tabindex="-1" data-tr="Beceriler">Skills</button>
+          <button type="button" id="education-tab" role="tab" aria-controls="education" aria-selected="false" tabindex="-1" data-tr="Eğitim ve ödüller">Education &amp; awards</button>
+        </div>
+        <div role="tabpanel" tabindex="0" id="profile" aria-labelledby="profile-tab">
+          <h3 data-tr="Ben Oguz. İstanbul’da yaşıyorum ve Paxie Games’te oyun animatörü olarak çalışıyorum.">I’m Oguz, a game animator at Paxie Games in Istanbul.</h3>
+          <p data-tr="İşimin en sevdiğim kısmı, bir hareketin oyuncunun elinde nasıl hissettirdiğini görmek. Spine’da 2D ve 2.5D rigler hazırlıyor, animasyonları Unity’ye aktarıyor ve zamanlamayı yazılımcılarla birlikte ayarlıyorum.">My favorite part of animation is testing how a movement feels with a controller in hand. I build 2D and 2.5D rigs in Spine, bring the animation into Unity and work with programmers on timing.</p>
+          <p data-tr="3D tarafında Apex Legends için Maya’da karakter rigleri kurdum. Rise Online World ve V.O.L.T için animasyonlar, Unreal sistemleri ve ekibin tekrar eden işlerini kolaylaştıran araçlar geliştirdim.">In 3D, I’ve built character rigs in Maya for Apex Legends and worked on animation, Unreal systems and pipeline tools for Rise Online World and V.O.L.T.</p>
+          <a class="text-link" href="https://www.linkedin.com/in/oguzxemir/" rel="noopener" target="_blank">LinkedIn <svg class="ico" aria-hidden="true"><use href="#up-right"/></svg></a>
+        </div>
+        <div role="tabpanel" tabindex="0" id="skills" aria-labelledby="skills-tab" hidden>
+          <dl>
+            <dt>Spine</dt><dd data-tr="2D ve 2.5D karakter rigleri, animasyon ve mesh optimizasyonu.">2D and 2.5D character rigging, animation and mesh optimization.</dd>
+            <dt>Unity &amp; C#</dt><dd data-tr="Spine entegrasyonu, prefab kurulumu, parçacık efektleri ve oynanış araçları.">Spine integration, prefabs, particle effects and tools for tuning gameplay.</dd>
+            <dt>Maya &amp; Blender</dt><dd data-tr="IK/FK, karakter, yaratık ve araç rigleri, sinematikler, modelleme ve mocap temizliği.">IK/FK, creature and vehicle rigs, cinematics, modeling and mocap cleanup.</dd>
+            <dt>Unreal Engine</dt><dd>Control Rig, Animation Blueprints, Blend Spaces, Sequencer &amp; IK Retargeting.</dd>
+            <dt>Python &amp; MEL</dt><dd data-tr="Otomatik rig kurulumu, toplu animasyon aktarımı ve dışa aktarma araçları.">Auto-rigging, batch retargeting and export tools.</dd>
+          </dl>
+        </div>
+        <div role="tabpanel" tabindex="0" id="education" aria-labelledby="education-tab" hidden>
+          <h3><a href="https://www.topkapi.edu.tr/" rel="noopener" target="_blank"><span data-tr="Topkapı Üniversitesi">Topkapı University</span> <svg class="ico" aria-hidden="true"><use href="#up-right"/></svg></a></h3>
+          <p data-tr="Animasyon bölümünde beş kişilik ekibimizle iki oyun geliştirdik. Her oyun için bir ayımız vardı.">I studied animation at Topkapı. Our team of five made two games for the university, with one month to finish each one.</p>
+          <h4 data-tr="Ödüller · Ağustos 2021">Awards · August 2021</h4>
+          <a class="award" href="https://play.google.com/store/apps/details?id=com.Ayvansaray.TopragaUmutOl&amp;hl=tr&amp;gl=US" rel="noopener" target="_blank">Toprak İçin Koş <svg class="ico" aria-hidden="true"><use href="#up-right"/></svg></a>
+          <p data-tr="Tedavi sürecindeki Toprak’a moral vermek için geliştirdiğimiz mobil oyun.">A mobile game we made to lift Toprak’s spirits during his recovery.</p>
+          <a class="award" href="https://play.google.com/store/apps/details?id=com.Ayvansarayniversitesi.BirFidanBirNefes" rel="noopener" target="_blank">Bir Fidan Bir Nefes <svg class="ico" aria-hidden="true"><use href="#up-right"/></svg></a>
+          <p data-tr="Orman yangınlarına dikkat çekmek için hazırladığımız oyun.">A game about forest fires and how to protect forests.</p>
         </div>
       </div>
     </section>
 
-    <!-- ░░ SH040 SKILLS ░░ -->
-    <section class="section skills" id="skills" data-key="Skills" data-shot="SH040">
-      <div class="wrap">
-        <header class="sec-head reveal">
-          <span class="sec-head__shot">SH040</span>
-          <h2>Channel box</h2>
-          <span class="sec-head__range" data-range></span>
-        </header>
-
-        <div class="channels">
-          <article class="channel reveal">
-            <div class="channel__top"><span class="mono">spine.2d</span><svg class="curve" viewBox="0 0 120 40" data-curve="0,20 15,34 35,4 55,26 75,14 95,21 120,19"><path/></svg></div>
-            <h3>Spine</h3>
-            <p>2D and 2.5D rigging and animation with optimized mesh topology, clean exports for developers and smooth Unity integration. Movement, anticipation, squash and stretch, and the rest of the principles.</p>
-          </article>
-          <article class="channel reveal">
-            <div class="channel__top"><span class="mono">unity.runtime</span><svg class="curve" viewBox="0 0 120 40" data-curve="0,36 20,36 60,4 100,12 120,10"><path/></svg></div>
-            <h3>Unity</h3>
-            <p>Particle systems, Spine integration and prefab setup. Configurable C# tools that let product and animation teams tune game feel. I own the quality and optimization of animation assets and work closely with programmers.</p>
-          </article>
-          <article class="channel reveal">
-            <div class="channel__top"><span class="mono">maya.blender</span><svg class="curve" viewBox="0 0 120 40" data-curve="0,36 30,34 50,6 70,4 120,20"><path/></svg></div>
-            <h3>Maya &amp; Blender</h3>
-            <p>Production-ready rigs for characters, creatures, weapons and vehicles, with IK/FK systems. Gameplay and cinematic animation, mocap cleanup and UE-compatible skeletons.</p>
-          </article>
-          <article class="channel reveal">
-            <div class="channel__top"><span class="mono">unreal.engine</span><svg class="curve" viewBox="0 0 120 40" data-curve="0,30 25,8 55,30 85,8 120,24"><path/></svg></div>
-            <h3>Unreal Engine</h3>
-            <p>Animation Blueprints, Blend Spaces, Control Rig, IK Retargeting and Sequencer, for gameplay and cinematics.</p>
-          </article>
-          <article class="channel reveal">
-            <div class="channel__top"><span class="mono">python.mel</span><svg class="curve" viewBox="0 0 120 40" data-curve="0,34 40,34 42,8 80,8 82,30 120,30"><path/></svg></div>
-            <h3>Python &amp; MEL</h3>
-            <p>Pipeline and automation tools for Maya and Unreal: auto-rigging, batch retargeting and export workflows.</p>
-          </article>
-          <article class="channel channel--list reveal">
-            <div class="channel__top"><span class="mono">misc.attrs</span></div>
-            <h3>Also in the toolbox</h3>
-            <ul class="tags tags--loose">
-              <li>Control Rig</li><li>IK Retargeting</li><li>Mocap cleanup</li><li>Blend Spaces</li><li>Sequencer</li><li>C#</li><li>Particle FX</li><li>Motion graphics</li><li>Video editing</li><li>Lighting</li><li>Modeling</li>
-            </ul>
-          </article>
-        </div>
+    <section class="wrap section" id="experience" aria-labelledby="career-title">
+      <div class="section-top">
+        <h2 id="career-title" class="display" data-tr="Deneyim">Experience</h2>
+        <a class="text-link" href="assets/Oguz_EMIR_Resume.pdf" download><svg aria-hidden="true" class="ico"><use href="#download"/></svg><span data-tr="CV indir">Download CV</span></a>
       </div>
+      <div id="positions"></div>
     </section>
 
-    <!-- ░░ SH050 PLAYGROUND ░░ -->
-    <section class="section play" id="playground" data-key="Playground" data-shot="SH050">
-      <div class="wrap">
-        <header class="sec-head reveal">
-          <span class="sec-head__shot">SH050</span>
-          <h2>Timing is the whole job</h2>
-          <span class="sec-head__range" data-range></span>
-        </header>
-        <p class="sec-lede reveal">This is a small graph editor. Drag the two tangent handles and watch how the spacing changes the ball. Same 24 frames, very different feel.</p>
-
-        <div class="ge reveal">
-          <div class="panel ge__graph">
-            <div class="panel__bar"><span>Graph Editor · translateX</span><span class="mono ge__code" id="geCode">cubic-bezier(.65,0,.35,1)</span></div>
-            <svg id="geSvg" viewBox="-12 -40 224 280" aria-label="Animation curve editor. Drag the orange handles.">
-              <g class="ge-grid" id="geGrid"></g>
-              <path class="ge-tan" id="geTan1"/><path class="ge-tan" id="geTan2"/>
-              <path class="ge-curve" id="geCurve"/>
-              <g id="geTicks"></g>
-              <circle class="ge-key" cx="0" cy="200" r="4.5"/><circle class="ge-key" cx="200" cy="0" r="4.5"/>
-              <circle class="ge-head" id="geHead" r="3.5"/>
-              <circle class="ge-handle" id="geH1" r="7" tabindex="0" role="slider" aria-label="Out tangent"/>
-              <circle class="ge-handle" id="geH2" r="7" tabindex="0" role="slider" aria-label="In tangent"/>
-            </svg>
-          </div>
-          <div class="panel ge__stage">
-            <div class="panel__bar"><span>Viewport · ball_ctrl</span><span class="mono">f <span id="geFrame">01</span>/24</span></div>
-            <canvas id="geCanvas" aria-label="Ball animated with the curve"></canvas>
-            <div class="ge__controls">
-              <div class="seg" role="group" aria-label="Curve presets">
-                <button class="chip" data-preset="0,0,1,1">Linear</button>
-                <button class="chip" data-preset=".55,0,1,.45">Ease in</button>
-                <button class="chip" data-preset="0,.55,.45,1">Ease out</button>
-                <button class="chip is-on" data-preset=".65,0,.35,1">Ease in-out</button>
-                <button class="chip" data-preset=".34,1.4,.64,1">Overshoot</button>
-                <button class="chip" data-preset=".6,-.28,.735,.045">Anticipate</button>
-              </div>
-              <div class="seg" role="group" aria-label="Display options">
-                <button class="chip is-on" data-opt="onion" aria-pressed="true">Onion skin</button>
-                <button class="chip is-on" data-opt="squash" aria-pressed="true">Squash &amp; stretch</button>
-                <button class="chip" data-opt="arc" aria-pressed="false">Arc</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ░░ SH060 EDUCATION & AWARDS ░░ -->
-    <section class="section extra" id="extra" data-key="Awards" data-shot="SH060">
-      <div class="wrap">
-        <header class="sec-head reveal">
-          <span class="sec-head__shot">SH060</span>
-          <h2>Education &amp; awards</h2>
-          <span class="sec-head__range" data-range></span>
-        </header>
-        <div class="extra__grid">
-          <a class="card card--edu reveal" href="https://www.topkapi.edu.tr/" target="_blank" rel="noopener">
-            <span class="card__kicker mono">education</span>
-            <h3>Topkapi University <span class="arrow">↗</span></h3>
-            <p class="card__sub">Animation</p>
-            <p>I already knew the principles of animation before university. I picked the department to meet people from the industry. There, a team of five of us built two computer games for the school, one month per game.</p>
-          </a>
-          <a class="card reveal" href="https://play.google.com/store/apps/details?id=com.Ayvansaray.TopragaUmutOl&hl=tr&gl=US" target="_blank" rel="noopener">
-            <span class="card__kicker mono">award · aug 2021</span>
-            <h3>Toprak İçin Koş <span class="arrow">↗</span></h3>
-            <p class="card__sub">School project</p>
-            <p>A mobile game we developed for Toprak, a patient with Superior Mesenteric Artery (SMA) syndrome. It supported his recovery and gave him something to be excited about.</p>
-          </a>
-          <a class="card reveal" href="https://play.google.com/store/apps/details?id=com.Ayvansarayniversitesi.BirFidanBirNefes" target="_blank" rel="noopener">
-            <span class="card__kicker mono">award · aug 2021</span>
-            <h3>Bir Fidan Bir Nefes <span class="arrow">↗</span></h3>
-            <p class="card__sub">Social responsibility project</p>
-            <p>A project to raise awareness about forest fires, aimed at educating the community and protecting nature.</p>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ░░ SH070 CONTACT ░░ -->
-    <section class="section contact" id="contact" data-key="Contact" data-shot="SH070">
-      <div class="wrap">
-        <header class="sec-head reveal">
-          <span class="sec-head__shot">SH070</span>
-          <h2>Final frame</h2>
-          <span class="sec-head__range" data-range></span>
-        </header>
-
-        <h2 class="contact__title reveal">Got a character<br>that needs to <em data-spring>move?</em></h2>
-
-        <div class="contact__mail reveal">
-          <a href="mailto:oguzemir.2210@gmail.com" class="mail">oguzemir.2210@gmail.com</a>
-          <button class="btn btn--ghost btn--sm" id="copyMail" data-copy="oguzemir.2210@gmail.com">Copy</button>
-        </div>
-
-        <div class="contact__grid">
-          <div class="contact__col reveal">
-            <span class="mono label">direct</span>
-            <span>Istanbul, Turkey</span>
-            <a class="btn btn--key btn--sm" href="cv/Oguz_EMIR_Resume.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
-          </div>
-          <div class="contact__col reveal">
-            <span class="mono label">elsewhere</span>
-            <a href="https://www.linkedin.com/in/oguzxemir/" target="_blank" rel="noopener">LinkedIn ↗</a>
-            <a href="https://www.artstation.com/oguzemir" target="_blank" rel="noopener">ArtStation ↗</a>
-            <a href="https://www.instagram.com/physicsanim" target="_blank" rel="noopener">Instagram ↗</a>
-            <a href="https://www.youtube.com/c/Hexae/videos" target="_blank" rel="noopener">YouTube ↗</a>
-          </div>
-          <div class="contact__col reveal">
-            <span class="mono label">free stuff</span>
-            <a href="https://physicss.gumroad.com/" target="_blank" rel="noopener">Free rigs on Gumroad ↗</a>
-            <span class="muted">Grab one, animate something, and tag me.</span>
-          </div>
-        </div>
-
-        <footer class="foot">
-          <span>© <span id="year">2026</span> Oguz Emir</span>
-          <span class="mono">end of shot · playback 24 fps</span>
-          <a href="#hero" class="mono">back to frame 0 ↑</a>
-        </footer>
-      </div>
+    <section id="playground" class="wrap section" aria-labelledby="lab-title">
+      <h2 id="lab-title" class="display" data-tr="Animasyon Atölyesi">Animation lab</h2>
+      <div id="lab"></div>
     </section>
   </main>
 
-  <!-- ░░ TIMELINE HUD ░░ -->
-  <div class="timebar" id="timebar" role="region" aria-label="Page timeline">
-    <button class="tb-play" id="tbPlay" aria-label="Play the page (Space)" title="Play / pause (Space)">
-      <svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
-      <svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z"/></svg>
-    </button>
-    <button class="tb-speed mono" id="tbSpeed" aria-label="Playback speed" title="Playback speed">1×</button>
-    <div class="tb-ruler" id="tbRuler" aria-label="Scrub the page" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
-      <div class="tb-ticks" id="tbTicks"></div>
-      <div class="tb-keys" id="tbKeys"></div>
-      <div class="tb-head" id="tbHead"><span class="tb-head__num mono" id="tbHeadNum">0</span></div>
+  <footer id="contact" class="ink">
+    <div class="wrap">
+      <div class="place"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg><span data-tr="İstanbul, Türkiye">Istanbul, Türkiye</span><time id="istanbul"></time></div>
+      <a class="display invitation" href="mailto:oguzemir.2210@gmail.com"><span data-tr="Konuşalım">Let’s talk</span><svg aria-hidden="true" class="ico"><use href="#up-right"/></svg></a>
+      <div class="email">
+        <a href="mailto:oguzemir.2210@gmail.com" id="email">oguzemir.2210@gmail.com</a>
+        <button type="button" aria-label="Copy email address" data-label="E-posta adresini kopyala" id="copy-mail" class="circle"><svg class="ico" aria-hidden="true"><use href="#copy"/></svg></button>
+        <span role="status" id="copied"></span>
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/oguzxemir/" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.artstation.com/oguzemir" rel="noopener" target="_blank">ArtStation</a>
+        <a href="https://www.instagram.com/physicsanim" rel="noopener" target="_blank">Instagram</a>
+        <a href="https://www.youtube.com/c/Hexae/videos" rel="noopener" target="_blank">YouTube</a>
+        <a href="https://physicss.gumroad.com/" rel="noopener" target="_blank">Gumroad</a>
+      </div>
+      <div class="colophon">
+        <span>© <span id="year">2026</span> Oguz Emir</span>
+        <a href="#top" class="text-link"><span data-tr="Başa dön">Back to top</span><svg class="ico up" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
     </div>
-    <div class="tb-info mono">
-      <span class="tb-shot" id="tbShot">SH000 · Hero</span>
-      <span class="tb-frame"><span id="tbFrame">0000</span><span class="muted">/<span id="tbTotal">0720</span></span></span>
+  </footer>
+
+  <dialog id="project" aria-labelledby="project-name">
+    <button type="button" class="circle" id="dismiss" aria-label="Close" data-label="Kapat" autofocus><svg class="ico" aria-hidden="true"><use href="#close"/></svg></button>
+    <div id="detail"><h2 id="project-name"></h2></div>
+    <div class="project-footer">
+      <span class="fraction" id="project-count"></span>
+      <button class="text-link" id="next-project" type="button"><span data-tr="Sonraki proje">Next project</span><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button>
     </div>
-    <span class="tb-hint mono" aria-hidden="true">space ▶ · , . keys</span>
-  </div>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script src="js/main.js?v=4.4" defer></script>
+  </dialog>
 </body>
 </html>

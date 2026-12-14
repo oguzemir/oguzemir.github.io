@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Oğuz Emir - Technical Artist</title>
+  <meta name="description" content="Oğuz Emir - Technical Artist. 2D/3D rigging, animation systems and game production pipelines. Blender, Maya, Spine2D, Unity, Unreal Engine.">
+  <meta property="og:title" content="Oğuz Emir - Technical Artist">
+  <meta property="og:description" content="2D/3D rigging, animation systems and game production pipelines.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Crect x='12' y='14' width='18' height='12' rx='3' fill='none' stroke='%23ff6a2b' stroke-width='3'/%3E%3Crect x='34' y='38' width='18' height='12' rx='3' fill='none' stroke='%2335e0d0' stroke-width='3'/%3E%3Cpath d='M30 20 C42 20 30 44 34 44' fill='none' stroke='%23ff6a2b' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=13">
+</head>
+<body>
+
+  <div id="screen">
+
+    <!-- ============ WALLPAPER ============ -->
+    <div id="wallpaper" aria-hidden="true">
+      <span class="wp-layer wp-1"></span>
+      <span class="wp-layer wp-2"></span>
+      <span class="wp-layer wp-3"></span>
+      <span class="wp-grid"></span>
+    </div>
+
+    <!-- ============ MENU BAR ============ -->
+    <div id="menubar">
+      <div class="mb-left">
+        <button class="mb-apple" id="appleBtn" type="button" aria-label="Apple menu" aria-expanded="false">
+          <svg viewBox="0 0 16 20" width="14" height="17" aria-hidden="true">
+            <path fill="currentColor" d="M13.29 10.6c-.02-2.2 1.79-3.26 1.87-3.31-1.02-1.49-2.6-1.7-3.17-1.72-1.35-.14-2.63.79-3.32.79-.68 0-1.74-.77-2.86-.75-1.47.02-2.83.85-3.59 2.17-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.25 2.74 2.2 1.1-.04 1.51-.71 2.84-.71 1.33 0 1.7.71 2.86.69 1.18-.02 1.93-1.08 2.65-2.14.84-1.23 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.32-3.5zM11.1 3.9c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/>
+          </svg>
+        </button>
+        <button class="mb-item mb-app" id="mbApp" type="button">Finder</button>
+        <button class="mb-item mb-menu" data-i18n="menu.file" type="button">File</button>
+        <button class="mb-item mb-menu" data-i18n="menu.edit" type="button">Edit</button>
+        <button class="mb-item mb-menu" data-i18n="menu.view" type="button">View</button>
+        <button class="mb-item mb-menu" data-i18n="menu.window" type="button">Window</button>
+        <button class="mb-item mb-menu" data-i18n="menu.help" type="button">Help</button>
+      </div>
+
+      <div class="mb-right">
+        <div class="mb-lang" role="group" aria-label="Language">
+          <button class="lang-btn" data-lang="en" type="button">EN</button>
+          <button class="lang-btn" data-lang="tr" type="button">TR</button>
+        </div>
+        <button class="mb-glyph mb-item" id="battBtn" type="button" aria-label="Battery" aria-expanded="false">
+          <svg viewBox="0 0 28 13" width="25" height="12">
+            <rect x="0.5" y="0.5" width="22" height="12" rx="3.6" fill="none" stroke="currentColor" opacity=".45"/>
+            <rect x="2" y="2" width="17" height="9" rx="2.2" fill="currentColor"/>
+            <path d="M24 4.3v4.4c1.1-.4 1.7-1.1 1.7-2.2S25.1 4.7 24 4.3z" fill="currentColor" opacity=".45"/>
+          </svg>
+        </button>
+        <button class="mb-glyph mb-item" id="wifiBtn" type="button" aria-label="Wi-Fi" aria-expanded="false">
+          <svg viewBox="0 0 18 13" width="16" height="12">
+            <path fill="currentColor" d="M9 12.2l2.3-2.8a3.6 3.6 0 0 0-4.6 0L9 12.2z"/>
+            <path fill="currentColor" opacity=".8" d="M9 5.6c1.7 0 3.3.6 4.5 1.7l1.4-1.7A9 9 0 0 0 9 3.4a9 9 0 0 0-5.9 2.2l1.4 1.7A6.7 6.7 0 0 1 9 5.6z"/>
+            <path fill="currentColor" opacity=".55" d="M9 1.1c2.6 0 5 .9 6.9 2.5L17.3 2A12.5 12.5 0 0 0 9-.7 12.5 12.5 0 0 0 .7 2l1.4 1.6A10.4 10.4 0 0 1 9 1.1z"/>
+          </svg>
+        </button>
+        <button class="mb-glyph mb-item" id="spotBtn" type="button" aria-label="Spotlight Search">
+          <svg viewBox="0 0 16 16" width="14" height="14">
+            <circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M11 11l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <span class="mb-clock" id="clock"></span>
+      </div>
+    </div>
+
+    <!-- ============ DESKTOP ============ -->
+    <div id="desktop">
+      <div id="widgets"></div>
+      <div id="deskIcons"></div>
+      <p class="desk-hint" id="deskHint" data-i18n="desk.hint">Double-click an icon - or use the Dock below</p>
+      <div id="windows"></div>
+    </div>
+
+    <!-- ============ DOCK ============ -->
+    <div id="dock">
+      <div class="dock-inner" id="dockInner"></div>
+    </div>
+
+    <!-- ============ MENUS / POPOVERS ============ -->
+    <div class="menu" id="appleMenu" hidden></div>
+    <div class="menu" id="ctxMenu" hidden></div>
+    <div class="popover" id="wifiPop" hidden></div>
+    <div class="popover" id="battPop" hidden></div>
+
+    <!-- ============ SPOTLIGHT ============ -->
+    <div id="spotlight" hidden>
+      <div class="spot-box">
+        <div class="spot-field">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <input type="text" id="spotInput" spellcheck="false" autocomplete="off">
+        </div>
+        <div class="spot-results" id="spotResults"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="js/data.js?v=13"></script>
+  <script src="js/game.js?v=13"></script>
+  <script src="js/physics.js?v=13"></script>
+  <script src="js/apps.js?v=13"></script>
+  <script src="js/main.js?v=13"></script>
+</body>
+</html>
