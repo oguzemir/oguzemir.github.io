@@ -35,4 +35,4 @@ Ana sayfa CV için `assets/Oguz_EMIR_Resume.pdf` dosyasını kullanır. Eski ba�
 - `armature.js` tek bir mekanik kolun 14 parçasını ve rig çizgilerini aynı Canvas üzerinde oluşturur. `timeline.js` ve `timeline.css` zaman çizelgesini, `arcade.js` ve `arcade.css` atölyeyi çalıştırır.
 - `assets/` altında görseller, CV, ikonlar, Anton ve DM Sans yazı tipleri ile lisansları yer alır.
 
-“Spider-Man & Peter Parker & Venom in one Rig | Maya” ve “Gwen & She-Venom in one Rig | Maya” ürünleri “Coming soon” etiketiyle gösterilir. Maya sahneleri, FBX dosyaları, fragmanlar ve yayımlanmamış ürünlerin indirme bağlantıları pakete dahil değildir.
+“Spider-Man & Peter Parker & Venom in one Rig | Maya” ve “Gwen & She-Venom in one Rig | Maya” ürünleri “Coming soon” etiketiyle gösterilir. İki kart da [@oguzemirart](https://www.instagram.com/oguzemirart/) Instagram profilini açar. Maya sahneleri, FBX dosyaları, fragmanlar ve yayımlanmamış ürünlerin indirme bağlantıları pakete dahil değildir.
