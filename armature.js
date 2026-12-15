@@ -2,7 +2,7 @@
 
 // One IK chain, with the live site's display layers and pointer response.
 (() => {
-  const hero = document.querySelector('#intro');
+  const hero = document.querySelector('#hero');
   const canvas = hero.querySelector('#armature');
   const ctx = canvas.getContext('2d');
   const pause = hero.querySelector('#motion-toggle');
@@ -417,7 +417,7 @@
 
   function follow(event) {
     if (!chain || event.isPrimary === false) return;
-    if (pressed === null && (paused || event.target.closest('.pose-tools'))) return;
+    if (pressed === null && (paused || event.target.closest('.pose-tools, a, button'))) return;
     if (pressed !== null && pressed !== event.pointerId) return;
     const bounds = canvas.getBoundingClientRect();
     pose(event.clientX - bounds.left, event.clientY - bounds.top);

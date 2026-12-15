@@ -14,25 +14,22 @@ Her klasör kendi kaynaklarını içerir. Eski sürümler ana sayfadan bağıms�
 | [v2](https://oguzemir.github.io/v2/) | Düğüm tabanlı portfolyo |
 | [v3](https://oguzemir.github.io/v3/) | Masaüstü arayüzü |
 | [v4](https://oguzemir.github.io/v4/) | Depodaki mevcut v4 arşivi |
-| [v5](https://oguzemir.github.io/v5/) | Yeni tasarımdan hemen önce yayında olan sürüm, `9558dda` |
+| [v5](https://oguzemir.github.io/v5/) | Özgün zaman çizelgesi tasarımı, `9558dda` |
 
-Ana sayfa CV için `assets/Oguz_EMIR_Resume.pdf` dosyasını kullanır. Eski bağlantıların çalışması için `cv/Oguz_EMIR_Resume.pdf` dosyası da korunur. CV değiştiğinde bu iki dosyayı birlikte güncelleyin.
+Ana sayfa CV için `cv/Oguz_EMIR_Resume.pdf` dosyasını kullanır. Eski bağlantıların çalışması için `assets/Oguz_EMIR_Resume.pdf` dosyası da korunur. CV değiştiğinde bu iki dosyayı birlikte güncelleyin.
 
 ## Kontroller
 
-- Girişteki mekanik tentacle imleci takip eder. İmleci 2,6 saniye sabit tutarsanız kol kendi hareketine döner. Dokunarak veya çizim alanına odaklanıp ok tuşlarıyla da poz verebilirsiniz. Shift tuşuyla adımı büyütebilirsiniz.
-- Duraklatma düğmesi hareketi dondurur. Bu durumda sürüklediğinizde kol bıraktığınız yerde kalır. Escape veya sıfırlama düğmesi başlangıç pozunu ve katmanları geri getirir. Hareket azaltma tercihi etkinse sayfa duraklatılmış açılır.
-- Skin metal segmentleri, Joints eklemleri, Wire tel kafesi gösterir. Onion skin önceki dört pozun izini çizer. Başlangıçta kapalıdır.
-- Zaman çizelgesini sürükleyebilir, elmaslarla bölümler arasında gezebilir veya sayfayı 0,5×, 1× ve 2× hızda oynatabilirsiniz. Sayfa odaktayken boşluk tuşu oynatır veya duraklatır. Virgül ile önceki, nokta ile sonraki bölüme gidersiniz.
-- Atölyede eğri editörü ve üç animasyon oyunu bulunur.
+- Açılış sayacı ilk ziyarette 0000’dan 0030’a ilerler. Aynı sekmedeki sonraki yüklemelerde ve azaltılmış hareket tercihinde açılış atlanır.
+- Girişteki mekanik kol imleci takip eder. Duraklatıp sürükleyerek veya ok tuşlarıyla poz verebilirsiniz. Escape başlangıç pozuna döner.
+- Free Products bölümündeki Maya ve Blender filtreleri on karta uygulanır. İlk iki kart “Coming soon” etiketiyle [@oguzemirart](https://www.instagram.com/oguzemirart/) hesabını açar. Diğer sekiz kart Gumroad’a gider.
+- Experience bölümünde tarih çizelgesindeki bir satıra tıklayarak görev ayrıntılarını açabilirsiniz.
+- Playground bölümünde Graph Editor, Pose Match, Fix the Rig ve Key the Beat bulunur.
+- Alt zaman çizelgesi 720 karedir. Boşluk oynatır ve duraklatır. Virgül ve nokta tuşları bölümler arasında gezinir.
 
-## İçerik ve dosyalar
+## Dosyalar
 
-- `index.html` sayfa metinlerini, gezinmeyi, yakında çıkacak iki ürünü ve iletişimi içerir. Türkçe metinler için `data-tr`, erişilebilir etiketler için `data-label` kullanılır.
-- `portfolio.js` projeleri ve iş deneyimini tutar. Metin çiftlerinde önce İngilizce, sonra Türkçe gelir.
-- `gumroad.js` yayımlanmış sekiz ürünün adını, yazılımını, kapak yolunu ve bağlantısını saklar. Bu ürünler iki önizlemenin hemen ardından aynı listede gösterilir. Maya ve Blender filtreleri tüm listeye uygulanır. Liste otomatik güncellenmez.
-- `main.js` gezinmeyi, dil seçimini, proje pencerelerini ve filtreleri yönetir. `style.css` sayfa renklerini ve yerleşimini tanımlar.
-- `armature.js` tek bir mekanik kolun 14 parçasını ve rig çizgilerini aynı Canvas üzerinde oluşturur. `timeline.js` ve `timeline.css` zaman çizelgesini, `arcade.js` ve `arcade.css` atölyeyi çalıştırır.
-- `assets/` altında görseller, CV, ikonlar, Anton ve DM Sans yazı tipleri ile lisansları yer alır.
-
-“Spider-Man & Peter Parker & Venom in one Rig | Maya” ve “Gwen & She-Venom in one Rig | Maya” ürünleri “Coming soon” etiketiyle gösterilir. İki kart da [@oguzemirart](https://www.instagram.com/oguzemirart/) Instagram profilini açar. Maya sahneleri, FBX dosyaları, fragmanlar ve yayımlanmamış ürünlerin indirme bağlantıları pakete dahil değildir.
+- `index.html` sayfa metinlerini, ürün kartlarını, iş geçmişini ve iletişim bağlantılarını içerir.
+- `css/style.css` ve `js/main.js` eski tasarımı, açılışı ve zaman çizelgesini yönetir.
+- `armature.js` mekanik kolu çizer. `arcade.js` ve `arcade.css` oyunlar ile eğri editörünü çalıştırır.
+- `img/` portfolyo görsellerini, `assets/` ürün kapaklarını ve yerel yazı tiplerini içerir. Yazı tipi lisansları `assets/fonts/` altındadır.
