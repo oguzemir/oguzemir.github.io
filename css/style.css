@@ -346,6 +346,11 @@ html:not(.js) .loader { animation: dismiss-loader 0s 3s forwards; }
 
 /* ---------- work / shots ---------- */
 .shots { display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px; }
+.work__more {
+  margin: clamp(24px, 4vw, 48px) 0 0; text-align: center; text-wrap: balance;
+  font-size: clamp(16px, 2vw, 24px); font-weight: 500; color: var(--text-2);
+}
+.work__more strong { color: var(--key); }
 .shot {
   --accent: var(--key);
   position: relative; grid-column: span 4; display: flex; flex-direction: column;
