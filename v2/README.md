@@ -10,8 +10,8 @@ v2/
   index.html
   css/style.css      theme: "node graph / viewport" - orange #ff6a2b + teal #35e0d0, Archivo + JetBrains Mono
   js/data.js         i18n dictionary (EN/TR) + all content: skills, stack, experience, projects, socials
-  js/main.js         node-graph hero, section scrubber, renderers, i18n, CV modal
-  assets/            own copy of images + CV (so the folder can be moved anywhere as-is)
+  js/main.js         node-graph hero, section scrubber, renderers, i18n
+  assets/            own copy of images (so the folder can be moved anywhere as-is)
 ```
 
 ## What changed vs. the root site

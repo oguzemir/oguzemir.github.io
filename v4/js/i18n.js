@@ -13,13 +13,10 @@ window.I18N = {
     "nav.projects": "Projects",
     "nav.rigs": "Free Rigs",
     "nav.contact": "Contact",
-    "nav.cv": "CV",
 
     "hero.eyebrow": "TECHNICAL ANIMATOR & SR. RIGGING ARTIST",
     "hero.desc": "24 y/o animator focused on 2D/3D animation, rigging systems and game animation pipelines — bringing characters to life in Unity & Unreal Engine.",
     "hero.cta1": "View Projects",
-    "hero.cta2": "View CV",
-    "cv.newtab": "Open in new tab ↗",
     "hero.scroll": "SCROLL",
     "hero.roles": [
       "I animate game characters.",
@@ -73,13 +70,10 @@ window.I18N = {
     "nav.projects": "Projeler",
     "nav.rigs": "Ücretsiz Rigler",
     "nav.contact": "İletişim",
-    "nav.cv": "CV",
 
     "hero.eyebrow": "TEKNİK ANİMATÖR & KIDEMLİ RIGGING ARTİSTİ",
     "hero.desc": "24 yaşında bir animatörüm; 2D/3D animasyon, rigging sistemleri ve oyun animasyon pipeline'larına odaklanıyorum — karakterlere Unity ve Unreal Engine'de hayat veriyorum.",
     "hero.cta1": "Projelere Bak",
-    "hero.cta2": "CV'yi Görüntüle",
-    "cv.newtab": "Yeni sekmede aç ↗",
     "hero.scroll": "KAYDIR",
     "hero.roles": [
       "Oyun karakterleri anime ediyorum.",

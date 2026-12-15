@@ -14,13 +14,11 @@ window.I18N = {
     "nav.projects": "Projects",
     "nav.rigs": "Free Rigs",
     "nav.contact": "Contact",
-    "nav.cv": "CV",
 
     "hero.status": "AVAILABLE FOR TECHNICAL ART WORK",
     "hero.role": "TECHNICAL ARTIST",
     "hero.desc": "I build rigging setups, game animations and technical tools that connect DCC to engine - Blender, Maya, Spine2D, Unity and Unreal Engine.",
     "hero.cta1": "See the work",
-    "hero.cta2": "Open CV",
     "hero.graphLabel": "PIPELINE GRAPH · LIVE",
     "hero.scroll": "SCROLL",
     "hero.roles": [
@@ -85,7 +83,6 @@ window.I18N = {
     "contact.locLabel": "BASED IN",
     "contact.loc": "Istanbul, Türkiye · Remote-friendly",
 
-    "cv.newtab": "Open in new tab ↗",
     "footer.note": "hand-rigged, hand-keyed, hand-coded"
   },
 
@@ -99,13 +96,11 @@ window.I18N = {
     "nav.projects": "Projeler",
     "nav.rigs": "Ücretsiz Rigler",
     "nav.contact": "İletişim",
-    "nav.cv": "CV",
 
     "hero.status": "TECHNICAL ART İŞLERİNE AÇIĞIM",
     "hero.role": "TECHNICAL ARTIST",
     "hero.desc": "DCC'yi engine'e bağlayan rigging kurulumları, oyun animasyonları ve teknik araçlar geliştiriyorum - Blender, Maya, Spine2D, Unity ve Unreal Engine.",
     "hero.cta1": "İşlere bak",
-    "hero.cta2": "CV'yi aç",
     "hero.graphLabel": "PIPELINE GRAFİĞİ · CANLI",
     "hero.scroll": "KAYDIR",
     "hero.roles": [
@@ -170,7 +165,6 @@ window.I18N = {
     "contact.locLabel": "KONUM",
     "contact.loc": "İstanbul, Türkiye · Uzaktan çalışmaya açık",
 
-    "cv.newtab": "Yeni sekmede aç ↗",
     "footer.note": "elle rig'lendi, elle key'lendi, elle kodlandı"
   }
 };

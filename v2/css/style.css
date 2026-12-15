@@ -146,7 +146,6 @@ em { font-style: normal; color: var(--accent); }
 .btn-ghost { color: var(--text); background: transparent; }
 .btn-ghost:hover { color: #150600; border-color: var(--accent); }
 
-.btn-sm { padding: 8px 15px; font-size: 0.76rem; }
 .btn-lg { padding: 16px 30px; font-size: 0.98rem; }
 
 .center { text-align: center; margin-top: 34px; }
@@ -1067,35 +1066,6 @@ em { font-style: normal; color: var(--accent); }
   font-size: 0.62rem;
 }
 .footer-note { color: var(--dim); }
-
-/* ============ CV MODAL ============ */
-.cv-modal { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; padding: 22px; }
-.cv-modal[hidden] { display: none; }
-.cv-backdrop { position: absolute; inset: 0; background: rgba(4, 5, 7, 0.88); backdrop-filter: blur(6px); }
-.cv-dialog {
-  position: relative;
-  width: min(980px, 100%);
-  height: min(86vh, 900px);
-  display: flex;
-  flex-direction: column;
-  border: 1px solid var(--line-2);
-  border-radius: 6px;
-  background: var(--bg-2);
-  overflow: hidden;
-}
-.cv-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  padding: 11px 14px;
-  border-bottom: 1px solid var(--line);
-  color: var(--muted);
-}
-.cv-actions { display: flex; align-items: center; gap: 16px; }
-.cv-close { font-size: 1rem; color: var(--muted); transition: color 0.2s; }
-.cv-close:hover { color: var(--accent); }
-#cvFrame { flex: 1; width: 100%; border: 0; background: #1a1c22; }
 
 /* ============ RESPONSIVE ============ */
 @media (max-width: 1080px) {

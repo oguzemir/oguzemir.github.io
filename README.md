@@ -16,8 +16,6 @@ Her klasör kendi kaynaklarını içerir. Eski sürümler ana sayfadan bağıms�
 | [v4](https://oguzemir.github.io/v4/) | Depodaki mevcut v4 arşivi |
 | [v5](https://oguzemir.github.io/v5/) | Özgün zaman çizelgesi tasarımı, `9558dda` |
 
-Ana sayfa CV için `cv/Oguz_EMIR_Resume.pdf` dosyasını kullanır. Eski bağlantıların çalışması için `assets/Oguz_EMIR_Resume.pdf` dosyası da korunur. CV değiştiğinde bu iki dosyayı birlikte güncelleyin.
-
 ## Kontroller
 
 - Açılış sayacı ilk ziyarette 0000’dan 0030’a ilerler. Aynı sekmedeki sonraki yüklemelerde ve azaltılmış hareket tercihinde açılış atlanır.

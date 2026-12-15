@@ -539,7 +539,6 @@
     appleMenu.innerHTML = menuHTML([
       { act: "aboutmac", label: t("menu.aboutmac") },
       "-",
-      { act: "cv", label: t("menu.cv") },
       { act: "wallpaper", label: t("ctx.wallpaper") },
       { act: "contact", label: t("app.contact") },
       "-",
@@ -548,7 +547,6 @@
     ]);
     wireMenu(appleMenu, function (act) {
       if (act === "aboutmac") openApp("aboutmac");
-      else if (act === "cv") openApp("cv");
       else if (act === "wallpaper") openApp("wallpaper");
       else if (act === "contact") openApp("contact");
       else if (act === "lang") setLang(lang === "en" ? "tr" : "en");

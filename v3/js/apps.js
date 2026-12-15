@@ -50,11 +50,6 @@
       '<g fill="#fff"><rect x="21" y="32" width="58" height="38" rx="6"/></g>' +
       '<path d="M23 36l27 20 27-20" fill="none" stroke="#1170e4" stroke-width="5" stroke-linejoin="round"/>'),
 
-    cv: sq("g-cv", "#f6f7fa", "#c9ced9",
-      '<g fill="#6b7280"><rect x="30" y="26" width="40" height="52" rx="5" fill="#fff"/>' +
-      '<path d="M37 40h26M37 50h26M37 60h17" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round"/></g>' +
-      '<path d="M60 26l10 10H60z" fill="#ff6a2b"/>'),
-
     terminal: sq("g-tm", "#3b3f4a", "#15171d",
       '<rect x="14" y="20" width="72" height="60" rx="8" fill="#0b0d12"/>' +
       '<path d="M28 40l10 8-10 8M46 58h20" stroke="#35e0d0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'),
@@ -353,22 +348,6 @@
             return '<a class="social" href="' + s.url + '" target="_blank" rel="noopener">' +
               s.icon + "<span>" + s.name + "</span><i>" + s.handle + "</i></a>";
           }).join("") + "</div>";
-      }
-    },
-
-    /* ---------------- CV (Preview) ---------------- */
-    cv: {
-      key: "app.cv",
-      icon: ICONS.cv,
-      w: 720, h: 660,
-      flush: true,
-      render: function (body, ctx) {
-        body.innerHTML =
-          '<div class="cv-wrap">' +
-            '<div class="cv-bar"><span class="mono">oguz-emir-cv.pdf</span>' +
-            '<a class="link" href="assets/cv/oguz-emir-cv.pdf" target="_blank" rel="noopener">' + ctx.t("cv.newtab") + "</a></div>" +
-            '<iframe src="assets/cv/oguz-emir-cv.pdf#view=FitH" title="CV"></iframe>' +
-          "</div>";
       }
     },
 
@@ -697,18 +676,11 @@
     null,
     "browser", "game", "smash", "graph", "terminal",
     null,
-    "wallpaper", "rigs", "contact", "cv"
+    "wallpaper", "rigs", "contact"
   ];
 
   /* Desktop icons */
   window.DESK_ICONS = [
-    {
-      app: "cv", labelKey: "desk.cv",
-      art: '<svg class="dicon-art" viewBox="0 0 100 100"><rect x="18" y="8" width="64" height="84" rx="7" fill="#f7f8fb"/>' +
-        '<path d="M62 8l20 20H62z" fill="#d4d9e3"/><path d="M30 44h40M30 56h40M30 68h24" stroke="#98a1b2" stroke-width="5" stroke-linecap="round"/>' +
-        '<rect x="14" y="58" width="42" height="28" rx="5" fill="#ff6a2b"/>' +
-        '<text x="35" y="78" font-family="Inter,sans-serif" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">PDF</text></svg>'
-    },
     {
       app: "projects", labelKey: "desk.projects",
       art: '<svg class="dicon-art" viewBox="0 0 100 100"><path d="M12 24h28l8 10h40a5 5 0 0 1 5 5v40a5 5 0 0 1-5 5H12a5 5 0 0 1-5-5V29a5 5 0 0 1 5-5z" fill="#3f8cff"/>' +

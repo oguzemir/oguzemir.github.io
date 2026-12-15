@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=1">
+  <link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 
@@ -52,7 +52,6 @@
         <button class="lang-btn" data-lang="en" type="button">EN</button>
         <button class="lang-btn" data-lang="tr" type="button">TR</button>
       </div>
-      <a href="assets/cv/oguz-emir-cv.pdf" class="btn btn-sm cv-open" data-i18n="nav.cv">CV</a>
       <button class="burger" id="navBurger" type="button" aria-label="Menu" aria-expanded="false">
         <span></span><span></span>
       </button>
@@ -90,7 +89,6 @@
 
           <div class="hero-cta">
             <a href="#projects" class="btn btn-primary" data-i18n="hero.cta1">See the work</a>
-            <a href="assets/cv/oguz-emir-cv.pdf" class="btn btn-ghost cv-open" data-i18n="hero.cta2">Open CV</a>
           </div>
 
           <div class="hero-socials" id="heroSocials"></div>
@@ -289,22 +287,7 @@
     <span class="mono footer-note" data-i18n="footer.note">hand-rigged, hand-keyed, hand-coded</span>
   </footer>
 
-  <!-- ============ CV MODAL ============ -->
-  <div class="cv-modal" id="cvModal" hidden>
-    <div class="cv-backdrop" data-cv-close></div>
-    <div class="cv-dialog" role="dialog" aria-modal="true" aria-label="CV">
-      <div class="cv-bar">
-        <span class="mono">oguz-emir-cv.pdf</span>
-        <span class="cv-actions">
-          <a class="mono link" href="assets/cv/oguz-emir-cv.pdf" target="_blank" rel="noopener" data-i18n="cv.newtab">Open in new tab ↗</a>
-          <button class="cv-close" type="button" aria-label="Close" data-cv-close>✕</button>
-        </span>
-      </div>
-      <iframe id="cvFrame" title="CV"></iframe>
-    </div>
-  </div>
-
-  <script src="js/data.js?v=1"></script>
-  <script src="js/main.js?v=1"></script>
+  <script src="js/data.js?v=2"></script>
+  <script src="js/main.js?v=2"></script>
 </body>
 </html>

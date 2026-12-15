@@ -135,7 +135,6 @@ p { margin: 0 0 1em; }
   content: ""; position: absolute; left: 50%; bottom: 2px; width: 6px; height: 6px; margin-left: -3px;
   background: var(--key); transform: rotate(45deg); border-radius: 1px;
 }
-.top__cv svg { width: 14px; height: 14px; }
 .menu-btn { display: none; width: 42px; height: 42px; border-radius: 10px; border: 1px solid var(--line-2); position: relative; }
 .menu-btn span { position: absolute; left: 12px; right: 12px; height: 1.5px; background: var(--text); transition: transform .35s var(--ease-over), top .35s; }
 .menu-btn span:first-child { top: 16px; }
@@ -465,10 +464,9 @@ p { margin: 0 0 1em; }
 .mail:hover { background-size: 100% 2px; color: var(--key); }
 .contact__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .contact__col { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; font-size: 17px; }
-.contact__col a:not(.btn) { transition: color .2s, transform .3s var(--ease-over); display: inline-block; }
-.contact__col a:not(.btn):hover { color: var(--key); transform: translateX(4px); }
+.contact__col a { transition: color .2s, transform .3s var(--ease-over); display: inline-block; }
+.contact__col a:hover { color: var(--key); transform: translateX(4px); }
 .contact__col .label { color: var(--muted); text-transform: uppercase; letter-spacing: .12em; margin-bottom: 4px; }
-.contact__col .btn { margin-top: 10px; }
 .foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 90px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 .foot a:hover { color: var(--text); }
 
@@ -546,8 +544,7 @@ p { margin: 0 0 1em; }
 
 @media (max-width: 860px) {
   :root { --top-h: 58px; }
-  .menu-btn { display: block; }
-  .top__cv { margin-left: auto; }
+  .menu-btn { display: block; margin-left: auto; }
   .nav {
     position: fixed; top: var(--top-h); left: 0; right: 0; flex-direction: column; gap: 0;
     padding: 8px var(--gutter) 20px; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: 0 30px 60px rgba(0,0,0,.6);

@@ -12,7 +12,6 @@ Local: <http://localhost:4173/> (the previous site lives in `v4/`)
   js/main.js          every interaction, split into numbered sections
   img/                originals
   img/web/            optimized WebP copies the site actually loads
-  cv/                 Oguz_EMIR_Resume.pdf
 ```
 
 ## What's in it
@@ -27,7 +26,7 @@ Local: <http://localhost:4173/> (the previous site lives in `v4/`)
 | Dopesheet (SH030) | career as tracks on a time ruler with a "now" line. Click a track to expand it |
 | Channel box (SH040) | skills, each with a small animation curve and a ball riding it |
 | Playground (SH050) | a working graph editor: drag the tangents, and the ball shows spacing with onion skin, squash & stretch and arcs |
-| Awards, Contact | education (featured), the two award projects, email copy button, socials, CV |
+| Awards, Contact | education (featured), the two award projects, email copy button, socials |
 
 ## Notes
 

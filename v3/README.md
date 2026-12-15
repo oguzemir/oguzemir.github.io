@@ -17,12 +17,12 @@ v3/
   js/physics.js    Rig Smash - the Verlet physics engine (standalone: window.startSmash)
   js/apps.js       one entry per app: icon, window size, renderer
   js/main.js       window manager, Dock, menu bar, popovers, Spotlight, widgets, pipeline graph
-  assets/          own copy of images + CV
+  assets/          local copies of images
 ```
 
 ## The shell
 
-- **Menu bar** - Apple menu (About This Mac, CV, contact, language, close all), per-app
+- **Menu bar** - Apple menu (About This Mac, contact, language, close all), per-app
   menus, EN/TR, and three *working* status items: Wi-Fi (toggle + network list),
   Battery (level, power source, Low Power Mode) and Spotlight.
 - **Spotlight** - click the magnifier or press ⌘K / Ctrl+K. Searches apps, skills and
@@ -31,7 +31,7 @@ v3/
   close / minimize (genie to the Dock) / zoom, double-click the bar to zoom, click to focus.
 - **Dock** - magnifies under the pointer, bounces on launch, shows a dot under running
   apps, click a focused app to minimize it.
-- **Desktop** - three widgets (live analog clock, sticky note, uptime), six icons you can
+- **Desktop** - three widgets (live analog clock, sticky note, uptime), five icons you can
   drag anywhere (positions snap to an 8px grid and are saved), and a right-click menu with
   "Change Wallpaper" and "Tidy Up Icons".
 - **Wallpaper** - eight presets in the Wallpaper app (also in the Apple menu and the
@@ -54,7 +54,7 @@ v3/
 | Wallpaper | desktop background presets + tidy-up for the icons |
 | Pipeline Graph | the live node graph from v2, now an app window |
 | Terminal | types out a short `whoami` session |
-| Free Rigs / Contact / Preview | Gumroad CTA, contact details, the CV in a PDF viewer |
+| Free Rigs / Contact | Gumroad CTA and contact details |
 
 ## Gem Rig (match-3)
 

@@ -313,37 +313,6 @@
     if (ring) ring.remove();
   }
 
-  /* ============ CV MODAL ============ */
-  var cvModal = document.getElementById("cvModal");
-  var cvFrame = document.getElementById("cvFrame");
-  var CV_PDF = "assets/cv/oguz-emir-cv.pdf";
-
-  function openCv() {
-    if (!cvFrame.getAttribute("src")) {
-      cvFrame.setAttribute("src", CV_PDF + "#view=FitH");
-    }
-    cvModal.hidden = false;
-    document.body.style.overflow = "hidden";
-  }
-  function closeCv() {
-    cvModal.hidden = true;
-    document.body.style.overflow = "";
-  }
-  document.querySelectorAll(".cv-open").forEach(function (btn) {
-    btn.addEventListener("click", function (e) {
-      e.preventDefault();
-      openCv();
-    });
-  });
-  if (cvModal) {
-    cvModal.querySelectorAll("[data-cv-close]").forEach(function (el) {
-      el.addEventListener("click", closeCv);
-    });
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && !cvModal.hidden) closeCv();
-    });
-  }
-
   /* ============ MARQUEE — duplicate content until it can loop seamlessly ============ */
   var marqueeTrack = document.getElementById("marqueeTrack");
   if (marqueeTrack) {

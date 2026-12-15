@@ -14,13 +14,11 @@ window.I18N = {
     "nav.projects": "Projects",
     "nav.rigs": "Free Rigs",
     "nav.contact": "Contact",
-    "nav.cv": "CV",
 
     "hero.status": "AVAILABLE FOR TECHNICAL ART WORK",
     "hero.role": "TECHNICAL ARTIST",
     "hero.desc": "I build rigging setups, game animations and technical tools that connect DCC to engine - Blender, Maya, Spine2D, Unity and Unreal Engine.",
     "hero.cta1": "See the work",
-    "hero.cta2": "Open CV",
     "hero.graphLabel": "PIPELINE GRAPH · LIVE",
     "hero.scroll": "SCROLL",
     "hero.roles": [
@@ -170,7 +168,6 @@ window.I18N = {
     "app.projects": "Projects",
     "app.rigs": "Free Rigs",
     "app.contact": "Contact",
-    "app.cv": "Preview",
     "app.terminal": "Terminal",
     "app.graph": "Pipeline Graph",
     "app.aboutmac": "About This Mac",
@@ -181,7 +178,6 @@ window.I18N = {
     "menu.window": "Window",
     "menu.help": "Help",
     "menu.aboutmac": "About This Mac",
-    "menu.cv": "Open CV…",
     "menu.lang": "Language",
     "menu.closeall": "Close All Windows",
 
@@ -199,7 +195,6 @@ window.I18N = {
     "mac.locationVal": "Istanbul, Türkiye · Remote-friendly",
     "mac.more": "More Info…",
 
-    "desk.cv": "CV.pdf",
     "desk.projects": "Projects",
     "desk.readme": "read-me.txt",
     "desk.hint": "Double-click an icon - or use the Dock below",
@@ -220,7 +215,6 @@ window.I18N = {
       "open portfolio --dock"
     ],
 
-    "cv.newtab": "Open in new tab ↗",
     "footer.note": "hand-rigged, hand-keyed, hand-coded"
   },
 
@@ -234,13 +228,11 @@ window.I18N = {
     "nav.projects": "Projeler",
     "nav.rigs": "Ücretsiz Rigler",
     "nav.contact": "İletişim",
-    "nav.cv": "CV",
 
     "hero.status": "TECHNICAL ART İŞLERİNE AÇIĞIM",
     "hero.role": "TECHNICAL ARTIST",
     "hero.desc": "DCC'yi engine'e bağlayan rigging kurulumları, oyun animasyonları ve teknik araçlar geliştiriyorum - Blender, Maya, Spine2D, Unity ve Unreal Engine.",
     "hero.cta1": "İşlere bak",
-    "hero.cta2": "CV'yi aç",
     "hero.graphLabel": "PIPELINE GRAFİĞİ · CANLI",
     "hero.scroll": "KAYDIR",
     "hero.roles": [
@@ -390,7 +382,6 @@ window.I18N = {
     "app.projects": "Projeler",
     "app.rigs": "Ücretsiz Rigler",
     "app.contact": "İletişim",
-    "app.cv": "Önizleme",
     "app.terminal": "Terminal",
     "app.graph": "Pipeline Grafiği",
     "app.aboutmac": "Bu Mac Hakkında",
@@ -401,7 +392,6 @@ window.I18N = {
     "menu.window": "Pencere",
     "menu.help": "Yardım",
     "menu.aboutmac": "Bu Mac Hakkında",
-    "menu.cv": "CV’yi Aç…",
     "menu.lang": "Dil",
     "menu.closeall": "Tüm Pencereleri Kapat",
 
@@ -419,7 +409,6 @@ window.I18N = {
     "mac.locationVal": "İstanbul, Türkiye · Uzaktan çalışmaya açık",
     "mac.more": "Daha Fazla Bilgi…",
 
-    "desk.cv": "CV.pdf",
     "desk.projects": "Projeler",
     "desk.readme": "beni-oku.txt",
     "desk.hint": "Bir ikona çift tıkla - ya da aşağıdaki Dock’u kullan",
@@ -440,7 +429,6 @@ window.I18N = {
       "open portfolio --dock"
     ],
 
-    "cv.newtab": "Yeni sekmede aç ↗",
     "footer.note": "elle rig'lendi, elle key'lendi, elle kodlandı"
   }
 };
