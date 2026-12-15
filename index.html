@@ -11,7 +11,7 @@
   <meta property="og:description" content="Spine, Unity and 3D rigging for games. Istanbul.">
   <meta property="og:image" content="img/web/profile.webp">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d0d0f'/%3E%3Cpath d='M16 5l11 11-11 11L5 16z' fill='%23ff6a2b'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="css/style.css?v=6.0">
+  <link rel="stylesheet" href="css/style.css?v=6.1">
   <link rel="stylesheet" href="arcade.css?v=6.0">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Oguz Emir","jobTitle":"Technical Artist","email":"mailto:oguzyeager@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Istanbul","addressCountry":"TR"},"url":"https://oguzemir.github.io/","sameAs":["https://www.linkedin.com/in/oguzxemir/","https://www.artstation.com/oguzemir","https://www.instagram.com/oguzemirart/"]}
@@ -65,36 +65,41 @@
         </div>
       </div>
 
-      <div class="hero__content wrap">
-        <h1 class="hero__title" aria-label="Oguz Emir">
-          <span class="line" data-spring>Oguz</span>
-          <span class="line line--outline" data-spring>Emir</span>
-        </h1>
-        <p class="hero__role reveal">Technical Artist</p>
-        <p class="hero__lede reveal">I bring game characters to life in 2D and 2.5D: Spine rigs and animation, integrated into Unity with C# tools the team can tune. When a project needs 3D, I rig and animate in Maya and Unreal too.</p>
-        <div class="hero__cta reveal">
-          <a class="btn btn--key" href="#work">See the work <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10m0 0l-4-4m4 4l4-4"/></svg></a>
-          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+      <div class="hero__intro">
+        <div class="hero__content wrap">
+          <h1 class="hero__title" aria-label="Oguz Emir">
+            <span class="line" data-spring>Oguz</span>
+            <span class="line line--outline" data-spring>Emir</span>
+          </h1>
+          <p class="hero__role reveal">Technical Artist</p>
+          <p class="hero__lede reveal">
+            <span>I bring game characters to life in 2D and 2.5D: Spine rigs and animation, integrated into Unity with C# tools the team can tune. When a project needs 3D, I rig and animate in Maya and Unreal too.</span>
+            <span class="hero__short">I rig and animate characters in Spine, Maya and Unreal, and build C# tools for Unity.</span>
+          </p>
+          <div class="hero__cta reveal">
+            <a class="btn btn--key" href="#work">See the work <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10m0 0l-4-4m4 4l4-4"/></svg></a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          </div>
         </div>
-      </div>
 
-      <div class="rig-stage">
-        <canvas class="hero__rig" id="armature" tabindex="0" role="group" aria-label="Move the pointer or use the arrow keys to pose the mechanical arm. Escape resets the pose."></canvas>
-        <div class="rig-tools pose-tools" role="group" aria-label="Rig controls">
-          <button type="button" class="chip pose-reset" id="motion-toggle" aria-label="Pause animation" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6v12M16 6v12"/><path d="m7 5 12 7-12 7Z"/></svg></button>
-          <button type="button" class="chip" data-layer="skin" aria-pressed="true">Skin</button>
-          <button type="button" class="chip" data-layer="joints" aria-pressed="true">Joints</button>
-          <button type="button" class="chip" data-layer="wire" aria-pressed="false">Wire</button>
-          <button type="button" class="chip" id="onion-switch" aria-pressed="false">Onion skin</button>
-          <button type="button" class="chip pose-reset" id="restore" aria-label="Reset pose and layers">
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>
-          </button>
-          <span class="rig-tools__hint">move the cursor, the rig follows</span>
+        <div class="rig-stage">
+          <canvas class="hero__rig" id="armature" tabindex="0" role="group" aria-label="Move the pointer or use the arrow keys to pose the mechanical arm. Escape resets the pose."></canvas>
+          <div class="rig-tools pose-tools" role="group" aria-label="Rig controls">
+            <button type="button" class="chip pose-reset" id="motion-toggle" aria-label="Pause animation" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6v12M16 6v12"/><path d="m7 5 12 7-12 7Z"/></svg></button>
+            <button type="button" class="chip" data-layer="skin" aria-pressed="true">Skin</button>
+            <button type="button" class="chip" data-layer="joints" aria-pressed="true">Joints</button>
+            <button type="button" class="chip" data-layer="wire" aria-pressed="false">Wire</button>
+            <button type="button" class="chip" id="onion-switch" aria-pressed="false">Onion skin</button>
+            <button type="button" class="chip pose-reset" id="restore" aria-label="Reset pose and layers">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>
+            </button>
+            <span class="rig-tools__hint">move the cursor, the rig follows</span>
+          </div>
         </div>
       </div>
 
       <dl class="stats wrap">
-        <div class="stat reveal"><dt>game credits</dt><dd><span data-count="7">0</span></dd><small>PC &amp; mobile</small></div>
+        <div class="stat reveal"><dt>game credits</dt><dd><span data-count="8">0</span></dd><small>PC &amp; mobile</small></div>
         <div class="stat reveal"><dt>working since</dt><dd><span data-count="2017" data-from="1990">1990</span></dd></div>
       </dl>
     </section>
@@ -164,11 +169,23 @@
             </div>
           </article>
 
-          <article class="shot shot--wide reveal" style="--accent:#e0348f">
+          <article class="shot reveal" style="--accent:#57c9ee">
+            <a class="shot__link" href="https://store.steampowered.com/app/4882420/Galanos/" target="_blank" rel="noopener" aria-label="Galanos on Steam"></a>
+            <div class="shot__media"><img src="img/web/galanos.jpg" alt="Galanos key art" width="1232" height="706" loading="lazy"></div>
+            <div class="shot__body">
+              <div class="shot__meta"><span>SH022</span><span>Jan 2026 – Jun 2026</span></div>
+              <h3>Galanos</h3>
+              <p class="shot__kind">5v5 football · PC</p>
+              <p>I rigged the characters, created gameplay animations and built a retargetable rigging system to share animations across characters.</p>
+              <ul class="tags"><li>Rigging</li><li>Gameplay animation</li><li>Retargeting</li></ul>
+            </div>
+          </article>
+
+          <article class="shot reveal" style="--accent:#e0348f">
             <a class="shot__link" href="https://store.steampowered.com/app/1172470/Apex_Legends/" target="_blank" rel="noopener" aria-label="Apex Legends on Steam"></a>
             <div class="shot__media"><img src="img/web/apex-legends.webp" alt="Apex Legends key art" loading="lazy" style="object-position:60% 30%"></div>
             <div class="shot__body">
-              <div class="shot__meta"><span>SH022</span><span>Oct 2025 – Mar 2026</span></div>
+              <div class="shot__meta"><span>SH023</span><span>Oct 2025 – Mar 2026</span></div>
               <h3>Apex Legends</h3>
               <p class="shot__kind">AAA battle royale · <b>100M+ players</b> · Freelance</p>
               <p>Character rigging in Maya: IK/FK systems and control rigs that animators like to work with.</p>
@@ -180,7 +197,7 @@
             <a class="shot__link" href="https://riseonlineworld.com/" target="_blank" rel="noopener" aria-label="Rise Online World website"></a>
             <div class="shot__media"><img src="img/web/rise-online.webp" alt="Rise Online World logo" loading="lazy"></div>
             <div class="shot__body">
-              <div class="shot__meta"><span>SH023</span><span>Sep 2023 – Feb 2026</span></div>
+              <div class="shot__meta"><span>SH024</span><span>Sep 2023 – Feb 2026</span></div>
               <h3>Rise Online World</h3>
               <p class="shot__kind">Released PC MMORPG</p>
               <p>Humanoid, quadruped and creature rigs, in-game and cinematic animation, automated retargeting.</p>
@@ -192,7 +209,7 @@
             <a class="shot__link" href="https://store.steampowered.com/app/3413390/VOLT/" target="_blank" rel="noopener" aria-label="V.O.L.T on Steam"></a>
             <div class="shot__media"><img src="img/web/volt.webp" alt="V.O.L.T key art" loading="lazy"></div>
             <div class="shot__body">
-              <div class="shot__meta"><span>SH024</span><span>Jun 2024 – Feb 2026</span></div>
+              <div class="shot__meta"><span>SH025</span><span>Jun 2024 – Feb 2026</span></div>
               <h3>V.O.L.T</h3>
               <p class="shot__kind">Upcoming PC hero shooter</p>
               <p>Character and weapon rigging, UE5 Animation Blueprints and Blend Spaces, and multi-rig automation tools in Python and MEL.</p>
@@ -204,7 +221,7 @@
             <a class="shot__link" href="https://store.steampowered.com/app/4839400/Old_War_Demo/" target="_blank" rel="noopener" aria-label="Old War on Steam"></a>
             <div class="shot__media"><img src="img/web/old-war.webp" alt="Old War: Legacy of Alp logo" loading="lazy"></div>
             <div class="shot__body">
-              <div class="shot__meta"><span>SH025</span><span>Jun 2023 – Sep 2023</span></div>
+              <div class="shot__meta"><span>SH026</span><span>Jun 2023 – Sep 2023</span></div>
               <h3>Old War</h3>
               <p class="shot__kind">Upcoming PC game</p>
               <p>In-game and cinematic animation, humanoid and creature rigs, retargeting automation and trailer editing.</p>
@@ -216,7 +233,7 @@
             <a class="shot__link" href="https://store.steampowered.com/app/2067260/Reflection_The_Greed/" target="_blank" rel="noopener" aria-label="Reflection: The Greed on Steam"></a>
             <div class="shot__media"><img src="img/web/reflection.webp" alt="Reflection: The Greed key art" loading="lazy"></div>
             <div class="shot__body">
-              <div class="shot__meta"><span>SH026</span><span>Dec 2021 – Apr 2023</span></div>
+              <div class="shot__meta"><span>SH027</span><span>Dec 2021 – Apr 2023</span></div>
               <h3>Reflection: The Greed</h3>
               <p class="shot__kind">Released PC horror</p>
               <p>In-game and cinematic animation, humanoid and creature rigs, retargeting automation and trailer editing.</p>
@@ -228,7 +245,7 @@
             <a class="shot__link" href="https://www.youtube.com/watch?v=9QSz9F0Pop0" target="_blank" rel="noopener" aria-label="Slime Spy trailer on YouTube"></a>
             <div class="shot__media"><img src="img/web/slime-spy.webp" alt="Slime Spy: Ninja Assassin comic-style art" loading="lazy"></div>
             <div class="shot__body">
-              <div class="shot__meta"><span>SH027</span><span>Dec 2021 – May 2022</span></div>
+              <div class="shot__meta"><span>SH028</span><span>Dec 2021 – May 2022</span></div>
               <h3>Slime Spy: Ninja Assassin</h3>
               <p class="shot__kind">Casual mobile · <b>100K+ downloads</b></p>
               <p>Character and prop rigs, gameplay and intro animations, attachment rigs and sockets.</p>
@@ -239,11 +256,11 @@
       </div>
     </section>
 
-    <!-- ░░ SH028 FREE PRODUCTS ░░ -->
-    <section id="products" class="section" data-key="Free Products" data-shot="SH028" aria-labelledby="product-title">
+    <!-- ░░ SH029 FREE PRODUCTS ░░ -->
+    <section id="products" class="section" data-key="Free Products" data-shot="SH029" aria-labelledby="product-title">
       <div class="wrap">
         <header class="sec-head reveal">
-          <span class="sec-head__shot">SH028</span>
+          <span class="sec-head__shot">SH029</span>
           <h2 id="product-title">Free Products<sup aria-live="polite">10</sup></h2>
           <div class="filters" role="group" aria-label="Filter by software">
             <button type="button" data-tool="all" aria-pressed="true">All</button>
@@ -550,8 +567,8 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/main.js?v=6.0" defer></script>
-  <script src="armature.js?v=6.0" defer></script>
+  <script src="js/main.js?v=6.1" defer></script>
+  <script src="armature.js?v=6.1" defer></script>
   <script src="arcade.js?v=6.0" defer></script>
 </body>
 </html>

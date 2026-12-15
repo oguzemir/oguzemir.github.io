@@ -18,7 +18,7 @@
   const target = { x: 0, y: 0, vx: 0, vy: 0 };
   const history = [];
   const step = 1000 / 60;
-  let width, height, chain, scale;
+  let width, height, chain, scale, hasHud;
   let paused = motion.matches, visible = true, showTrail = false;
   let pointer = null, pressed = null, request = null;
   let lastTime = 0, elapsed = 0, remainder = 0, fpsTime = 0, frames = 0;
@@ -50,6 +50,7 @@
     if (width === bounds.width && height === bounds.height && canvas.width === w && canvas.height === h) return;
     width = bounds.width;
     height = bounds.height;
+    hasHud = fps.getClientRects().length > 0;
     canvas.width = w;
     canvas.height = h;
     ctx.setTransform(w / width, 0, 0, h / height, 0, 0);
@@ -285,7 +286,7 @@
     const labelX = clamp(x, 48, width - 48);
     const labelY = y - r - 7;
     const nearHud = labelX < 170 || width - labelX < 130;
-    if (nearHud) ctx.globalAlpha = clamp((labelY - 52) / 14, 0, 1);
+    if (hasHud && nearHud) ctx.globalAlpha = clamp((labelY - 52) / 14, 0, 1);
     ctx.textAlign = 'center';
     ctx.lineWidth = 3;
     ctx.strokeStyle = '#101014';
@@ -350,7 +351,8 @@
     const dx = clamp(x, margin, width - Math.max(margin, total * .145)) - root.x;
     const maxY = root.y - total * Math.max(.32, Math.sqrt(Math.max(0, .42 ** 2 - (dx / total) ** 2)));
     const edge = Math.max(clamp((115 - x) / 48, 0, 1), clamp((x - width + 115) / 48, 0, 1));
-    const dy = clamp(y, 53 + edge * 25 * scale, maxY) - root.y;
+    const minY = hasHud ? 53 + edge * 25 * scale : 20 + 31 * scale;
+    const dy = clamp(y, minY, maxY) - root.y;
     const factor = Math.min(1, total * .984 / Math.hypot(dx, dy));
     return { x: root.x + dx * factor, y: root.y + dy * factor };
   }
@@ -417,7 +419,7 @@
 
   function follow(event) {
     if (!chain || event.isPrimary === false) return;
-    if (pressed === null && (paused || event.target.closest('.pose-tools, a, button'))) return;
+    if (pressed === null && (paused || event.pointerType === 'touch' || event.target.closest('.pose-tools, a, button'))) return;
     if (pressed !== null && pressed !== event.pointerId) return;
     const bounds = canvas.getBoundingClientRect();
     pose(event.clientX - bounds.left, event.clientY - bounds.top);

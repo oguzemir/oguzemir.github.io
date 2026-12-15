@@ -61,6 +61,9 @@
   };
   menuBtn.addEventListener("click", () => setMenu(!nav.classList.contains("is-open")));
   addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
+  document.addEventListener("click", (e) => {
+    if (nav.classList.contains("is-open") && !top.contains(e.target)) setMenu(false);
+  });
 
   /* ------------------------------------------------------------------------
      3. REVEALS + COUNTERS
@@ -215,8 +218,22 @@
   const tbFrame = $("#tbFrame"), tbShot = $("#tbShot"), tbKeys = $("#tbKeys"), tbTicks = $("#tbTicks");
   const navLinks = $$(".nav a");
   const sections = $$("[data-key]");
+  const compact = matchMedia("(max-width: 860px), (max-width: 960px) and (max-height: 520px)");
   $("#tbTotal").textContent = pad(FRAMES);
   let keys = [], maxScroll = 1;
+
+  // On small screens give each section its own touch target. Keep taps,
+  // dragging and the playhead on the same scale, even after a filter changes.
+  function mapTimeline(value, from, to) {
+    if (!compact.matches) return value;
+    for (let i = 1; i < keys.length; i++) {
+      const a = keys[i - 1], b = keys[i];
+      if (value <= b[from] && b[from] > a[from]) {
+        return lerp(a[to], b[to], (value - a[from]) / (b[from] - a[from]));
+      }
+    }
+    return value;
+  }
 
   function measure() {
     maxScroll = Math.max(1, document.documentElement.scrollHeight - innerHeight);
@@ -225,13 +242,13 @@
       p: i === 0 ? 0 : clamp((s.getBoundingClientRect().top + scrollY) / maxScroll, 0, 1),
     }));
     tbKeys.innerHTML = "";
-    keys.forEach((k) => {
+    keys.forEach((k, i) => {
+      k.x = compact.matches ? i * keys.at(-1).p / (keys.length - 1) : k.p;
       const b = document.createElement("button");
       b.className = "tb-key";
-      b.style.left = k.p * 100 + "%";
+      b.style.left = k.x * 100 + "%";
       b.setAttribute("aria-label", `Jump to ${k.name}`);
       b.innerHTML = `<span>${k.shot} · ${k.name}</span>`;
-      b.addEventListener("pointerdown", (e) => e.stopPropagation());
       b.addEventListener("click", () => { stopPlay(); scrollTo({ top: k.p * maxScroll, behavior: reduced ? "auto" : "smooth" }); });
       k.btn = b;
       tbKeys.appendChild(b);
@@ -259,7 +276,7 @@
     ticking = false;
     const p = clamp(scrollY / maxScroll, 0, 1);
     const f = p * FRAMES;
-    head.style.left = p * 100 + "%";
+    head.style.left = mapTimeline(p, "p", "x") * 100 + "%";
     headNum.textContent = Math.round(f);
     tbFrame.textContent = pad(f);
     ruler.setAttribute("aria-valuenow", Math.round(p * 100));
@@ -281,14 +298,30 @@
   function scrubTo(clientX) {
     const r = ruler.getBoundingClientRect();
     const p = clamp((clientX - r.left) / r.width, 0, 1);
-    scrollTo(0, p * maxScroll);
+    scrollTo(0, mapTimeline(p, "x", "p") * maxScroll);
   }
   ruler.addEventListener("pointerdown", (e) => {
+    if (!e.isPrimary || e.button !== 0) return;
     stopPlay();
-    ruler.setPointerCapture(e.pointerId);
-    scrubTo(e.clientX);
-    const mv = (ev) => scrubTo(ev.clientX);
-    const up = () => { ruler.removeEventListener("pointermove", mv); ruler.removeEventListener("pointerup", up); ruler.removeEventListener("pointercancel", up); };
+    const key = e.target.closest(".tb-key");
+    let dragging = !key;
+    (key || ruler).setPointerCapture(e.pointerId);
+    if (dragging) scrubTo(e.clientX);
+    const mv = (ev) => {
+      if (ev.pointerId !== e.pointerId) return;
+      if (!dragging) {
+        if (Math.abs(ev.clientX - e.clientX) < 5) return;
+        dragging = true;
+        ruler.setPointerCapture(e.pointerId);
+      }
+      scrubTo(ev.clientX);
+    };
+    const up = (ev) => {
+      if (ev.pointerId !== e.pointerId) return;
+      ruler.removeEventListener("pointermove", mv);
+      ruler.removeEventListener("pointerup", up);
+      ruler.removeEventListener("pointercancel", up);
+    };
     ruler.addEventListener("pointermove", mv);
     ruler.addEventListener("pointerup", up);
     ruler.addEventListener("pointercancel", up);
@@ -376,7 +409,20 @@
     const lines = document.createElement("div"); lines.className = "sheet__lines"; lines.setAttribute("aria-hidden", "true");
     for (let m = Math.ceil(from / 12) * 12; m < to; m += 12) { const l = document.createElement("i"); l.style.left = pct(m) + "%"; lines.appendChild(l); }
     sheet.insertBefore(lines, ruler.nextSibling);
-    $("#sheetNow").style.left = `calc(var(--label-w) + (100% - var(--label-w)) * ${pct(now) / 100})`;
+    const nowLine = $("#sheetNow");
+    nowLine.style.left = `calc(var(--label-w) + (100% - var(--label-w)) * ${pct(now) / 100})`;
+    // Keep the year ticks, but omit labels that run into the live date.
+    const years = $$(".yr", ruler);
+    new ResizeObserver(() => {
+      const limit = nowLine.offsetLeft - ruler.offsetLeft - $("span", nowLine).offsetWidth - 5;
+      let next = 0;
+      for (const year of years) {
+        const end = year.offsetLeft + year.offsetWidth;
+        const fits = year.offsetLeft >= next && end <= limit;
+        year.style.visibility = fits ? "" : "hidden";
+        if (fits) next = end + 5;
+      }
+    }).observe(ruler);
 
     $$(".track", sheet).forEach((tr, i) => {
       const s = ym(tr.dataset.start), e = tr.dataset.end === "now" ? now : ym(tr.dataset.end) + 1;
